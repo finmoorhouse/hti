@@ -25,11 +25,9 @@
       transform-origin: 50% 50%;
       transform-style: preserve-3d;
       will-change: transform;
-      /* animation-play-state: paused !important; */
     }
   
     &:after {
-      /* content: ''; */
       position: relative;
       display: block;
       width: 22rem;

@@ -4,12 +4,9 @@
   <meta charset="utf-8"/>
   <meta name="generator" content="Eleventy">
   <link href="https://github.com/finmoorhouse" rel="me">
-  <link rel="webmention" href="https://webmention.io/www.finmoorhouse.com/webmention">
-  <link rel="pingback" href="https://webmention.io/www.finmoorhouse.com/xmlrpc">
   <meta property="og:type" content="website">
   <meta name="author" content="Hear This Idea">
   <meta name="theme-color" content="#333948">
-  <meta name="monetization" content="ilp.uphold.com/4rHyDzRz66Dw">
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
 
   <!-- Analytics -->
@@ -23,15 +20,6 @@
     } else {
       document.documentElement.classList.remove('dark')
     }
-
-    // Whenever the user explicitly chooses light mode
-    // localStorage.theme = 'light'
-
-    // Whenever the user explicitly chooses dark mode
-    // localStorage.theme = 'dark'
-
-    // Whenever the user explicitly chooses to respect the OS preference
-    // localStorage.removeItem('theme')
   </script>
   
   <!-- Twitter meta tags -->
@@ -88,12 +76,10 @@
       <link rel="stylesheet" href="{{styleLink}}"/>
       {% endfor %}
   {% endif %}
+  {% if 'class="katex' in content %}
+  <link rel="stylesheet" href="/katex/katex.min.css"/>
+  {% endif %}
 
-  <!-- Netlify Identity Widget -->
-  <!-- {% if page.url == "/" %}
-  <script type="text/javascript" src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  {% endif %} -->
-  
   <title>{% if title %}{{ title }} - {% endif %}{{ site.author }}</title>
 </head>
 <body id="top" class="bg-white dark:bg-flexoki-black">
@@ -109,60 +95,41 @@
       {% endif %} target="_self">{{ item.name }}</a>
     </li>
     {% endfor %}
-    <li class="inline cursor-pointer sm:px-2 h-8 px-0" id="theme-toggle" type="button">
-      <a href="{{ item.url }}"
-      class="opacity-100 decoration-dotted p-0 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-md box-border  relative top-1"
-      target="_self">
-      <div id="theme-toggle-dark-icon" class="hidden bg-slate-800 opacity-50"></div>
-      <div id="theme-toggle-light-icon" class="hidden bg-flexoki-300"></div>
-    </a>
+    <li class="inline sm:px-2 h-8 px-0">
+      <button type="button" id="theme-toggle" aria-label="Toggle dark mode"
+        class="cursor-pointer p-1 rounded-md relative top-1 hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-yellow-400">
+        <span id="theme-toggle-dark-icon" class="block hidden bg-slate-800 opacity-50" aria-hidden="true"></span>
+        <span id="theme-toggle-light-icon" class="block hidden bg-flexoki-300" aria-hidden="true"></span>
+      </button>
     </li>
   </ul></nav>
   <main class="prose font-serif pt-12 pb-16 dark:prose-invert prose-flexoki">
     {{ content | safe }}
-    {#<small >{{ site.author }} &copy; {{ site.copyrightYear }}</small>#}
   </main>
   <script>
-    var themeToggleDarkIcon = document.getElementById("theme-toggle-dark-icon");
-    var themeToggleLightIcon = document.getElementById("theme-toggle-light-icon");
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById("theme-toggle");
+      var darkIcon = document.getElementById("theme-toggle-dark-icon");
+      var lightIcon = document.getElementById("theme-toggle-light-icon");
 
-    // Change the icons inside the button based on previous settings
-    if (
-        localStorage.getItem("theme") === "dark" ||
-        (!("theme" in localStorage) &&
-            window.matchMedia("(prefers-color-scheme: dark)").matches)
-    ) {
-        themeToggleLightIcon.classList.remove("hidden");
-    } else {
-        themeToggleDarkIcon.classList.remove("hidden");
-    }
+      // Show the icon for the theme you'd switch *to*.
+      function syncToggle() {
+        var isDark = root.classList.contains("dark");
+        lightIcon.classList.toggle("hidden", !isDark);
+        darkIcon.classList.toggle("hidden", isDark);
+        toggle.setAttribute("aria-pressed", String(isDark));
+      }
 
-    var themeToggleBtn = document.getElementById("theme-toggle");
+      syncToggle();
 
-    themeToggleBtn.addEventListener("click", function () {
-        // Toggle icons inside button
-        themeToggleDarkIcon.classList.toggle("hidden");
-        themeToggleLightIcon.classList.toggle("hidden");
-        // If set via local storage previously
-        if (localStorage.getItem("theme")) {
-            if (localStorage.getItem("theme") === "light") {
-                document.documentElement.classList.add("dark");
-                localStorage.setItem("theme", "dark");
-            } else {
-                document.documentElement.classList.remove("dark");
-                localStorage.setItem("theme", "light");
-            }
-        // If NOT set via local storage previously
-        } else {
-            if (document.documentElement.classList.contains("dark")) {
-                document.documentElement.classList.remove("dark");
-                localStorage.setItem("theme", "light");
-            } else {
-                document.documentElement.classList.add("dark");
-                localStorage.setItem("theme", "dark");
-            }
-        }
-    });
+      toggle.addEventListener("click", function () {
+        var isDark = root.classList.toggle("dark");
+        try { localStorage.setItem("theme", isDark ? "dark" : "light"); } catch (e) {}
+        syncToggle();
+        document.dispatchEvent(new CustomEvent("themechange"));
+      });
+    })();
 </script>
 </body>
 </html>

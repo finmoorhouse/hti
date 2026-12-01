@@ -1,6 +1,3 @@
-const matter = require("gray-matter");
-const fs = require("fs");
-
 function cloudBG(content, path) {
   const cloudinaryPrefix =
     "https://res.cloudinary.com/hear-this-idea/image/upload/";
@@ -30,9 +27,9 @@ function cloudImage(
 ) {
   const cloudinaryPrefix =
     "https://res.cloudinary.com/hear-this-idea/image/upload/";
-  const str = fs.readFileSync(this.page.inputPath, "utf8");
-  // Reading the file to get the 'number' frontmatter field.
-  const data = matter(str).data;
+  // Episode images live under episodes/<number>/ on Cloudinary. Read the
+  // page's `number` front matter from the template context.
+  const data = this.ctx?.environments ?? this.ctx ?? {};
   const episodePrefix = data.number ? `episodes/${data.number}/` : "";
   // Create a link to the original size image
   const originalSizeUrl = `${cloudinaryPrefix}${episodePrefix}${path}`;

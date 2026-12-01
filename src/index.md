@@ -12,8 +12,6 @@ extraStyle:
   style="background-image: url({{ 'pages/home/hti-mosaic-bw.png' | bgsrcfilter }})"
 >
 
-<!-- This div needs some work, e.g. to work on mobile, and to looks nice. Maybe make it yellow. -->
-<!-- {% image "pages/home/logo.png" "Podcast cover art" %} -->
 
 <!-- https://codepen.io/jasonhibbs/pen/dyKEdvY -->
 <div class="blobs z-2" role="presentation">
@@ -39,7 +37,6 @@ extraStyle:
 
 <div class="absolute inset-0 bg-pink-600 opacity-30 z-0 mix-blend-overlay sm:max-h-full max-h-[300px]"></div>
 
-<!-- bg-gradient-to-t from-transparent to-amber-600 -->
 <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-100 z-0 mix-blend-multiply from-30% to-50%"></div>
 <div class="bg-zinc-800 sm:bg-opacity-50 sm:bg-blend-multiply bg-opacity-70 bg-blend-normal align-middle m-0 z-1 relative sm:p-8 pb-6 p-4">
 <div class="absolute inset-0 -z-1 mix-blend-normal opacity-10 sm:max-h-full max-h-[300px] bg-repeat" style="background-image: url(https://res.cloudinary.com/hear-this-idea/image/upload/pages/home/noise-dark.png)"></div>
@@ -53,7 +50,6 @@ extraStyle:
 
 </div>
 </div>
-<!-- <div class="absolute inset-0 bg-gradient-to-t from-slate-600 to-transparent opacity-80 z-0 mix-blend-multiply hidden"></div> -->
 </div>
 <hr/>
 

@@ -1,13 +1,6 @@
-[[plugins]]
-    package = "netlify-plugin-11ty"
-    [plugins.inputs]
-        # eleventy-img outputDir, path relative to publish directory
-        cache_img = 'img/'
-        cache_img_httpHeader = false
-
-        # eleventy-fetch cacheDir, path relative to publish directory
-        cache_assets = '../.cache/'
-        cache_other = []
 [build]
   publish = "build"
-  command = "npm run build"
+  command = "pnpm run build"
+
+[build.environment]
+  PNPM_VERSION = "10.34.9"

@@ -14,14 +14,9 @@ pagination:
   {% for post in pagination.items | sort(true, false, 'data.number') %}
   <a href="{{ post.url }}" class="no-underline p-0 rounded-md overflow-hidden  leading-6 ring-2 ring-gray-100 dark:ring-flexoki-800 dark:ring-1 hover:bg-slate-100 hover:ring-gray-300 dark:hover:bg-flexoki-950 dark:hover:ring-flexoki-600 text-slate-50  shadow-sm flex flex-row sm:flex-col">
 
-      {% if post.data.backgroundImage %} {% set backgroundImage =
-      post.data.backgroundImage %} {% set episodeNumber = post.data.number %} {%
-      featured "episodes/"+episodeNumber+"/"+backgroundImage, "Alt text" %} {% if
-      post.data.number %}
-      <!-- <span class="font-mono my-0">{{ post.data.number }}</span> {% endif %}
-      <h2 class="font-medium my-0 text-slate-50">{{ post.data.title }}</h2> -->
-
-      {% endfeatured %} {% endif %}
+      {% if post.data.backgroundImage %}
+      {% featured "episodes/"+post.data.number+"/"+post.data.backgroundImage %}{% endfeatured %}
+      {% endif %}
 
       <div class="p-2 sm:border-t-2 border-gray-100 dark:border-flexoki-800 relative sm:text-sm text-xs flex-1 dark:sm:border-t" >
         <span class="font-mono my-0 py-4 text-slate-500 dark:text-flexoki-600">{{

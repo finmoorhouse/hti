@@ -12,7 +12,6 @@ path: grants
 
 
 
-<!-- ![Share image](/Users/fin/dev/hti/src/images/grants/grants-banner.png) -->
 
 </div>
 
