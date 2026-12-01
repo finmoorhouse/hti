@@ -1,5 +1,6 @@
 ---
 title: Ajay Karpur on Metagenomic Sequencing
+description: "Ajay Karpur on metagenomic sequencing, how cheap and widespread pathogen detection could help us respond to new pandemics, and other biosecurity countermeasures."
 audio: https://pinecast.com/listen/27cb556d-0a7b-47a6-94d6-af0ed477deef.mp3
 path: karpur
 number: "49"

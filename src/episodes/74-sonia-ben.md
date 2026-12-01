@@ -1,5 +1,6 @@
 ---
 title: Sonia Ben Ouagrham-Gormley on Barriers to Bioweapons
+description: "Sonia Ben Ouagrham-Gormley on why bioweapons are harder to build than often assumed, the role of tacit knowledge, and how AI could change biological risk."
 audio: https://storage.pinecast.net/podcasts/f1c56aeb-cd79-49fd-b861-9670ab54c593/audio/487ff4d3-1a36-42c5-98a2-fa3b03ec3423/HTI_Sonia_master_w_chapters.mp3
 path: ben-ouagrham-gormley 
 number: 74

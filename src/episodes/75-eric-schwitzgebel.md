@@ -1,5 +1,6 @@
 ---
 title: Eric Schwitzgebel on the Weirdness of the World
+description: "Philosopher Eric Schwitzgebel on the possibility of AI consciousness, how to avoid major moral mistakes about digital minds, and the unreliability of introspection."
 audio: https://pinecast.com/listen/f99cb1d0-8bc4-4677-a760-49ed4840dafc.mp3
 path: schwitzgebel
 number: 75

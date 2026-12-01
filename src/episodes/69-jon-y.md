@@ -1,5 +1,6 @@
 ---
 title: Jon Y (Asianometry) on Problems And Progress in Semiconductor Manufacturing
+description: "Jon Y of Asianometry on the compute trends behind recent AI progress, the geopolitics of the semiconductor supply chain, and the hype around LK-99."
 audio: https://pinecast.com/listen/de8670e9-b83c-4826-8d96-67ba5f91c89a.mp3
 featuredImage: jon-share.png
 backgroundImage: jon-bg-smaller.jpg

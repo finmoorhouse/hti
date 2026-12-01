@@ -1,5 +1,6 @@
 ---
 title: Tamay Besiroglu on Explosive Growth from AI
+description: "Tamay Besiroglu of Epoch AI on the arguments for explosive economic growth from AI automation, what could stand in the way, and what happens to human incomes."
 audio: https://pinecast.com/listen/b3f7b933-6858-4f8c-9407-651edd68436a.mp3
 path: besiroglu
 number: 79

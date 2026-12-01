@@ -3,6 +3,7 @@ number: "67"
 path: assadi
 date: "2023-07-18"
 title: "Guive Assadi on Whether Humanity Will Choose Its Future"
+description: "Guive Assadi on whether competitive pressures could produce an 'evolutionary future' nobody chose, and what could prevent it, from world government to coordination."
 audio: "https://pinecast.com/listen/db9bffba-7ab6-446d-9e0b-33a6f62f57e7.mp3"
 featuredImage: "assadi-share.png"
 backgroundImage: "guive-bg-1.png"

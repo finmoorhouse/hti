@@ -1,5 +1,6 @@
 ---
 title: Cynthia Schuck-Paim on Quantifying Animal Welfare
+description: "Cynthia Schuck-Paim of the Welfare Footprint Project on how to measure animal suffering, which animals feel pain, and how fish and chicken farming compare."
 audio: https://pinecast.com/listen/da3830d9-c51f-440b-8926-3cd9f1ca289b.mp3
 path: schuck
 number: 81

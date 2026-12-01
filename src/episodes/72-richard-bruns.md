@@ -1,5 +1,6 @@
 ---
 title: Richard Bruns on Indoor Air Quality
+description: "Richard Bruns on the health costs of unclean indoor air, how much better air could reduce pandemic risk, and fixes from filtration to germicidal UV light."
 audio: https://pinecast.com/listen/38218c00-7dcf-4f1b-9a45-d0d5b96be32f.mp3
 featuredImage: bruns-share.png
 backgroundImage: air-simulation-7.png

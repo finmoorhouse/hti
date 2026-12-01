@@ -1,5 +1,6 @@
 ---
 title: Michelle Lavery on the Science of Animal Welfare
+description: "Michelle Lavery on how scientists study animal emotions and preferences, when anthropomorphising helps, and how animal welfare science can inform advocacy."
 audio: https://pinecast.com/listen/c4ee676f-5ad1-4d8c-bd61-9ff3b1a662ab.mp3
 path: lavery
 number: 73

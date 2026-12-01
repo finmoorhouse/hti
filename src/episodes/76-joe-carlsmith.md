@@ -1,5 +1,6 @@
 ---
 title: Joe Carlsmith on Scheming AI
+description: "Joe Carlsmith on 'scheming' AI: whether advanced AI systems might fake alignment during training in order to gain power later, and how likely that is."
 audio: https://pinecast.com/listen/53812091-a56a-41e1-ab60-c858019bddcd.mp3
 path: carlsmith
 number: 76

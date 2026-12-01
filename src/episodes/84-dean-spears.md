@@ -1,5 +1,6 @@
 ---
 title: Dean Spears on the Case for People
+description: "Dean Spears on why global population is set to peak and decline, what is driving falling fertility, and the case that a larger future population would be good."
 audio: https://pinecast.com/listen/831dcc3b-87a8-4722-b536-10732b2009df.mp3
 path: spears
 number: 84

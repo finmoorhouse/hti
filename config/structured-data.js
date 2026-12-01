@@ -23,12 +23,13 @@ function podcastSeriesSchema() {
   return toJsonLd(series);
 }
 
-function podcastEpisodeSchema(title, number, audio, url, date, image) {
+function podcastEpisodeSchema(title, number, audio, url, date, image, description) {
   return toJsonLd({
     "@type": "PodcastEpisode",
     name: title,
     url: `${site.url}${url}`,
     episodeNumber: String(Number(number)),
+    ...(description && { description }),
     ...(date && { datePublished: new Date(date).toISOString().slice(0, 10) }),
     ...(image && { image }),
     ...(audio && {

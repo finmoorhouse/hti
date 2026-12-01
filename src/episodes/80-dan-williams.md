@@ -1,5 +1,6 @@
 ---
 title: Dan Williams on How Persuasion Works
+description: "Philosopher Dan Williams on how persuasion really works, 'luxury beliefs' and the marketplace of ideas, whether misinformation is overrated, and AI and polarisation."
 audio: https://pinecast.com/listen/9b78e31d-e893-4cfe-92b6-37dab44ed45c.mp3
 path: williams
 number: 80

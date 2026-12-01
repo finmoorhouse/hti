@@ -47,7 +47,7 @@
 
   <!-- Structured data -->
   {% if number and audio %}
-  <script type="application/ld+json">{% podcastEpisodeSchema title, number, audio, page.url, page.date, shareImage %}</script>
+  <script type="application/ld+json">{% podcastEpisodeSchema title, number, audio, page.url, page.date, shareImage, description %}</script>
   {% elif page.url == "/" %}
   <script type="application/ld+json">{% podcastSeriesSchema %}</script>
   {% endif %}

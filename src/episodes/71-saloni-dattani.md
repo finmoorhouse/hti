@@ -1,5 +1,6 @@
 ---
 title: Saloni Dattani on Malaria Vaccines and Missing Data in Global Health
+description: "Saloni Dattani on the history of malaria, why a vaccine took so long, rolling out the RTS,S vaccine, and why so much global health data is missing."
 audio: https://pinecast.com/listen/9eef99f9-56b7-46b0-b2d6-9bf2a77dac47.mp3
 featuredImage: saloni-share.png
 backgroundImage: malaria-bg-2.jpg

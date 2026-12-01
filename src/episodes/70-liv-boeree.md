@@ -1,5 +1,6 @@
 ---
 title: Liv Boeree on Healthy vs Unhealthy Competition
+description: "Former poker champion Liv Boeree on the poker mindset, betting on your beliefs, Moloch and lose-lose competition, and whether AI might act like a corporation."
 audio: https://pinecast.com/listen/5c7460a5-d4fd-48c9-9775-3ac2c219184d.mp3
 featuredImage: liv-share.png
 backgroundImage: liv-bg-4.png

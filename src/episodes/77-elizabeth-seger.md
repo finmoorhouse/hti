@@ -1,5 +1,6 @@
 ---
 title: Elizabeth Seger on Open Source AI
+description: "Elizabeth Seger on what 'open source' really means for AI, how open weights help safety research, and when open-sourcing frontier models may do more harm than good."
 audio: https://pinecast.com/listen/56712a2f-e38e-458f-bb2a-4274cef22da5.mp3
 path: seger
 number: 77

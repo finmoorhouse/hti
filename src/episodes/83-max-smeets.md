@@ -1,5 +1,6 @@
 ---
 title: Max Smeets on Barriers to Cyberweapons
+description: "Max Smeets on why cyberattacks are harder than they look, how norms around cyber operations formed, lessons from Russia-Ukraine, and how AI could change cyberwar."
 audio: https://pinecast.com/listen/f9c3d4cc-0c75-489a-9237-edb245682466.mp3
 path: smeets
 number: 83

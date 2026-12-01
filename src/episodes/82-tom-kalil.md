@@ -1,5 +1,6 @@
 ---
 title: Tom Kalil on Institutions for Innovation (with Matt Clancy)
+description: "Tom Kalil and Matt Clancy on institutions for innovation: incentive prizes, the National Nanotechnology Initiative, metascience, and 'influence without authority'."
 audio: https://pinecast.com/listen/599f897e-cc1b-4838-baef-b0f05643b9bf.mp3
 path: kalil
 number: 82

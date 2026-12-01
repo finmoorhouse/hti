@@ -3,6 +3,7 @@ number: "23"
 path: "marcus"
 date: "2021-02-08"
 title: "Marcus Daniell on High Impact Athletes, Communicating EA, and the Purpose of Sport"
+description: "Olympic tennis player Marcus Daniell on founding High Impact Athletes, encouraging athletes to give effectively, and what sport is really for."
 audio: "https://pinecast.com/listen/5ee45fbc-4841-4a70-9f82-8652aa84681e.mp3"
 featuredImage: "marcus-featured-2.jpg"
 backgroundImage: "tennis-sunset.jpg"
@@ -10,7 +11,6 @@ spotify: "https://open.spotify.com/episode/107JHyPtE5VEiLYvq6wXpV?si=ZiYp_dYCQbC
 apple: "https://podcasts.apple.com/gb/podcast/23-marcus-daniell-on-high-impact-athletes-ea-outreach/id1496501781?i=1000508148242"
 google: "tinyurl.com/87k5ruw8"
 status: "live"
-description: "Marcus Daniell is an Olympian tennis player and the founder of High Impact Athletes."
 ---
 
 

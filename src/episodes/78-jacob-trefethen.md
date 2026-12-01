@@ -1,5 +1,6 @@
 ---
 title: Jacob Trefethen on Global Health R&D
+description: "Jacob Trefethen on life-saving health technologies that may not exist without a concerted push, how global health R&D works, and how to speed it up."
 audio: https://pinecast.com/listen/2b327691-e76d-4a61-a438-5e34a57350e6.mp3
 path: trefethen
 number: 78
