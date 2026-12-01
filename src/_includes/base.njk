@@ -22,52 +22,40 @@
     }
   </script>
   
-  <!-- Twitter meta tags -->
+  {%- set pageTitle = title or site.title %}
+  {%- set pageDescription = description or site.description %}
+  {%- set shareImage = featuredImage | shareImageUrl(number) %}
+  {%- set pageUrl = canonicalUrl or (site.url + page.url) %}
+
+  <!-- Social / Open Graph -->
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ pageTitle }}">
+  <meta property="og:description" content="{{ pageDescription }}">
+  <meta property="og:url" content="{{ pageUrl }}">
+  <meta property="og:image" content="{{ shareImage }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@hearthisidea">
-  <meta name="twitter:creator" content="Hear This Idea">
+  <meta name="twitter:title" content="{{ pageTitle }}">
+  <meta name="twitter:description" content="{{ pageDescription }}">
+  <meta name="twitter:image" content="{{ shareImage }}">
+  <meta name="description" content="{{ pageDescription }}">
 
-  <!-- Description -->
-  {% if description %}
-  <meta name="twitter:description" content="{{ description }}">
-  <meta name="description" content="{{ description }}">
-  <meta property="og:description" content="{{ description }}">
-  {% else %}
-  <meta name="twitter:description" content="{{ site.description }}">
-  <meta name="description" content="{{ site.description }}">
-  <meta property="og:description" content="{{ site.description }}">
-  {% endif %}  
+  {% if page.url != "/404.html" %}
+  <link rel="canonical" href="{{ pageUrl }}">
+  {% endif %}
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }} (podcast feed)" href="{{ site.feed }}">
 
-  <!-- Title -->
-  {% if title %}
-  <meta name="twitter:title" content="{{ title }}">
-  <meta property="og:title" content="{{ title }}">
-  {% else %}
-  <meta name="twitter:title" content="Hear This Idea">
-  <meta property="og:title" content="Hear This Idea">
+  <!-- Structured data -->
+  {% if number and audio %}
+  <script type="application/ld+json">{% podcastEpisodeSchema title, number, audio, page.url, page.date, shareImage %}</script>
+  {% elif page.url == "/" %}
+  <script type="application/ld+json">{% podcastSeriesSchema %}</script>
   {% endif %}
-  
-  <!-- Share image for episodes -->
-  {% if featuredImage %}
-    {% if 'https' in featuredImage %}
-  <meta name="twitter:image" content="{{ featuredImage }}">
-  <meta property="og:image" content="{{ featuredImage }}">
-  <meta name="image" content="{{ featuredImage }}">
-    {% else %}
-  <meta name="twitter:image" content="https://hti-images.netlify.app/episodes/{{ number }}/{{ featuredImage }}">
-  <meta property="og:image" content="https://hti-images.netlify.app/episodes/{{ number }}/{{ featuredImage }}">
-  <meta name="image" content="https://hti-images.netlify.app/episodes/{{ number }}/{{ featuredImage }}">
-    {% endif %}
-  {% else %}
-  <meta name="twitter:image" content="https://hti-images.netlify.app/share-images/hti-share.jpg">
-  <meta property="og:image" content="https://hti-images.netlify.app/share-images/hti-share.jpg">
-  <meta name="image" content="https://hti-images.netlify.app/share-images/hti-share.jpg">
-  {% endif %}
-  
-  {% if canonicalUrl %}
-  <!-- Canonical URL -->
-  <link rel="canonical" href="{{canonicalUrl}}" />
-  {% endif %}
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Space+Mono:wght@400&display=swap">
 
   <!-- Additional styling -->
   <link rel="stylesheet" href="/global-processed.css"/>
