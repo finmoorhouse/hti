@@ -1,8 +1,3 @@
-const wordStats = require("@photogabble/eleventy-plugin-word-stats");
-const pluginTOC = require("eleventy-plugin-toc");
-
-// Other shortcodes
-
 function dateToString(date) {
   // Check if date is a string
   if (typeof date === "string") {

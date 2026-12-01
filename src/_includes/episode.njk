@@ -1,38 +1,31 @@
 ---
 layout: base.njk
-extraStyle:
-  ["/style/episode.css", "https://unpkg.com/katex@latest/dist/katex.min.css"]
+extraStyle: ["/style/episode.css"]
 ---
 
-{% set var = number+"/"+backgroundImage %} {% bg
-"episodes/"+number+"/"+backgroundImage %}
+{% bg "episodes/"+number+"/"+backgroundImage %}
 <span
   class="px-3 py-1 rounded-md bg-opacity-50 bg-slate-800 dark:bg-flexoki-950 dark:bg-opacity-90 font-sans mb-3 text-slate-200 dark:text-flexoki-300 bg-blend-multiply inline-block border border-slate-400 dark:border-flexoki-500 shadow-sm border-opacity-50 align-top sm:text-base text-sm"
 >
-  Episode {{ number }} &#8226; {% if page.date %}
+  Episode {{ number }}{% if page.date %} &#8226;
   {{
     page.date.toLocaleDateString("en-GB", {
       year: "numeric",
       month: "long",
       day: "numeric"
     })
-  }}
+  }}{% endif %}
 </span>
 <h1
   class="flex flex-col justify-end text-slate-50 sm:min-h-[180px] sm:text-4xl text-2xl sm:font-bold font-normal mt-12 mb-2"
 >
   {{ title }}
 </h1>
-{% endif %} {% endbg %} {% if content | toc %}
+{% endbg %} {% if content | toc %}
 
 <div
   class="hidden sm:flex flex-wrap justify-center mb-2 rounded-md pt-2 mx-auto"
 >
-  <!-- <span
-    href="{{ item.url }}"
-    class="no-underline mr-2 font-sans mb-2 hidden md:block align-bottom"
-    >App links:
-  </span> -->
   {% for item in links.items %}
   <a
     href="{{ item.url }}"
@@ -49,21 +42,43 @@ extraStyle:
   src="https://embed.type3.audio/player.js"
 ></script>
 <script>
-  document.addEventListener("DOMContentLoaded", function() {
-    const htmlElement = document.documentElement;
-    const type3Player = document.querySelector("type-3-player");
+  // Player colours for each theme. Re-applied whenever the theme is toggled.
+  (function () {
+    const playerThemes = {
+      light: {
+        "background-color": "#f1f5f9",
+        "primary-color": "#374151",
+        "waveform-color": null,
+        "play-button-color": "#fde047",
+        "play-button-icon-color": "#545559",
+        "play-button-icon-color-hover": "#f1f5f9",
+        "custom-css": "[id^='t3a-player-root'] {border: 1px solid #c5d2dc; padding-bottom: 12px;}",
+      },
+      dark: {
+        "background-color": "#1C1B1A",
+        "primary-color": "#CECDC3",
+        "waveform-color": "#B7B5AC",
+        "play-button-color": "#B7B5AC",
+        "play-button-icon-color": "#343331",
+        "play-button-icon-color-hover": "#343331",
+        "custom-css": "[id^='t3a-player-root'] {border: 1px solid #6F6E69;}",
+      },
+    };
 
-    if (htmlElement.classList.contains("dark")) {
-      // Adjust the attributes below to your desired dark mode colors:
-      type3Player.setAttribute("background-color", "#1C1B1A"); // Dark mode background color
-      type3Player.setAttribute("primary-color", "#CECDC3"); // Dark mode primary color
-      type3Player.setAttribute("waveform-color", "#B7B5AC"); // Dark mode primary color
-      type3Player.setAttribute("play-button-color", "#B7B5AC"); // Dark mode primary color
-      type3Player.setAttribute("play-button-icon-color", "#343331"); // Dark mode primary color
-      type3Player.setAttribute("play-button-icon-color-hover", "#343331"); // Dark mode primary color
-      type3Player.setAttribute("custom-css", "[id^='t3a-player-root'] {border: 1px solid #6F6E69;}"); // Dark mode primary color
+    function applyPlayerTheme() {
+      const player = document.querySelector("type-3-player");
+      if (!player) return;
+      const isDark = document.documentElement.classList.contains("dark");
+      const attrs = playerThemes[isDark ? "dark" : "light"];
+      for (const [name, value] of Object.entries(attrs)) {
+        if (value === null) player.removeAttribute(name);
+        else player.setAttribute(name, value);
+      }
     }
-  });
+
+    document.addEventListener("DOMContentLoaded", applyPlayerTheme);
+    document.addEventListener("themechange", applyPlayerTheme);
+  })();
 </script>
 <type-3-player
   mp3-url="{{ audio }}"
@@ -84,22 +99,14 @@ extraStyle:
   secondary-font-family="ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji"
 >
 </type-3-player>
-<!-- Can add to player: box-shadow: 0 1px 8px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.1);}" -->
 <div class="flex flex-wrap mt-5 justify-center">
   <a
     href="/episodes"
     class="rounded-md font-sans no-underline py-1 px-3 font-medium text-gray-700 hover:outline outline-1 outline-gray-300 dark:outline-flexoki-800 box-border sm:inline-block hidden dark:text-flexoki-300"
     >← Back to all episodes</a
   >
-  <!-- <span
-    href="/episodes"
-    class="rounded-md font-sans no-underline py-2 px-0 mb-4 inline-block text-slate-400"
-    >&#8226;</span
-  > -->
   <a
-    href="https://tally.so/r/3qDPqY?title={{ title }}&number={{
-      number
-    }}"
+    href="https://tally.so/r/3qDPqY?title={{ title | urlencode }}&number={{ number | string | urlencode }}"
     class="ml-4 rounded-md font-sans no-underline py-1 px-3 font-medium text-gray-700 inline-block hover:outline outline-1 outline-gray-300 dark:outline-flexoki-800 box-border dark:text-flexoki-300"
     >Leave feedback ↗</a
   >
@@ -148,9 +155,7 @@ extraStyle:
     >← Back to all episodes</a
   >
   <a
-    href="https://tally.so/r/3qDPqY?title={{ title }}&number={{
-      number
-    }}"
+    href="https://tally.so/r/3qDPqY?title={{ title | urlencode }}&number={{ number | string | urlencode }}"
     class="rounded-md bg-slate-100 font-sans no-underline py-1 px-3 mx-2 border border-gray-300 shadow-sm font-medium text-gray-700 hover:bg-gray-50 text-center xs:text-left max-w-[350px] dark:bg-flexoki-950 dark:border-flexoki-900"
     >Leave feedback<span class="hidden sm:inline"> on this episode</span> ↗</a
   >

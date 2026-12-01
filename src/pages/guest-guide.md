@@ -33,7 +33,7 @@ You can [see all our previous episodes here](https://hearthisidea.com/episodes).
 
 ### Who are we?
 
-Fin and Luca were previously researchers at the [Future of Humanity ](https://www.fhi.ox.ac.uk/)[Institute](https://www.fhi.ox.ac.uk/). Now Luca is a Research Fellow at [Open Philanthropy](https://openphilanthropy.org/), and Fin is a Researcher at [Longview Philanthropy](https://www.longview.org/). Before that, Luca studied economics and Fin studied philosophy.
+Fin and Luca were previously researchers at the [Future of Humanity Institute](https://www.futureofhumanityinstitute.org/). Before that, Luca studied economics and Fin studied philosophy.
 
 ## Before the interview
 

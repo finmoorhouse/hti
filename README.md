@@ -2,13 +2,13 @@
 
 ## URL
 
-https://www.hearthisidea.com
+https://hearthisidea.com
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/f082086e-b9ef-432b-9f58-9de8845521d2/deploy-status)](https://app.netlify.com/sites/hti/deploys)
 
 ## About
 
-This is the current version of the website for the podcast https://www.hearthisidea.com. It was made by [me](https://finmoorhouse.com/).
+This is the current version of the website for the podcast https://hearthisidea.com. It was made by [me](https://finmoorhouse.com/).
 
 This is a static site built on [Eleventy](https://www.11ty.dev/) (11ty) and hosted on [Netlify](https://www.netlify.com/), with [Tailwind CSS](https://tailwindcss.com/) and a small number of additional plugins. The [previous version](https://github.com/finmoorhouse/hearthisidea.com/) of the site was built using [Gatsby JS](https://www.gatsbyjs.com/).
 
@@ -16,11 +16,13 @@ This is a static site built on [Eleventy](https://www.11ty.dev/) (11ty) and host
 
 You're welcome to use this site as a starter for your own site or blog, but note that it's incomplete, poorly documented, and not built for legibility.
 
-Still, to run the site locally:
+Still, to run the site locally (Node 22, see `.node-version`; [pnpm](https://pnpm.io/)):
 
 - Clone this repo
-- Run `npm install`
-- Run `npm run dev`
+- Run `pnpm install`
+- Run `pnpm run dev`
+
+`pnpm run build` produces the production build in `build/`. Netlify runs the same command on every push.
 
 ## Notes
 
@@ -45,21 +47,13 @@ In the [previous version](https://github.com/finmoorhouse/hearthisidea.com/) of 
 
 I found it surprisingly difficult to find a solution for hosting images using Eleventy that allowed me to (i) process them with `eleventy-image`, (ii) use the standard Markdown image syntax rather than some kind of custom shortcode, and (iii) didn't feel too kludgy or inefficient. I couldn't find a way to get all three, which is strange, since I thought many people would be in my predicament. The approach I went for was to host my images on a [Netlify Large Media](https://docs.netlify.com/large-media/setup/) setup (using Git LFS); and then Eleventy would download, process, and cache the images. I forfeited (ii), since I can't get this to work with the standard Markdown image syntax. 
 
-This still feels a bit fiddly, even if it weren't for the fact that Netlify [recently discontinued](https://docs.netlify.com/large-media/setup/) their Large Media offering, so my setup will probably break in months to years. I plan to switch to Cloudinary, and maybe get Cloudinary to do all processing server-side, bypassing `netlify-image`.
-
-Any ideas on this front greatly appreciated!
-
-### Netlify CMS
-
-I installed [Netlify CMS](https://v1.netlifycms.org/) to give a way to edit the site without directly interfacing with `git`.
-
-It seems to work quite nicely (though adding images remains a kludge and doesn't play well with the media interface, as mentioned).
+This still felt a bit fiddly, even if it weren't for the fact that Netlify discontinued their Large Media offering. So images are now hosted on [Cloudinary](https://cloudinary.com/), which does all resizing and format conversion server-side: the shortcodes in `config/cloud-images.js` just build Cloudinary URLs, so builds don't download or process any images.
 
 ### Dark mode
 
 I was intimidated by how to add a dark mode, but it wasn't so tricky. Tailwind [supports dark modes](https://tailwindcss.com/docs/dark-mode) well — the trick is to toggle a `.dark` class on the top-level `<html>` element (using JS), and then you use the `dark:` modifier Tailwind gives you.
 
-In my `tailwind.config.js`, I added the colours from [Steph Ango's] delightful(https://stephango.com/) [Flexoki](https://stephango.com/flexoki) colour scheme.
+In my `tailwind.config.js`, I added the colours from [Steph Ango's](https://stephango.com/) delightful [Flexoki](https://stephango.com/flexoki) colour scheme.
 
 ---
 

@@ -1,5 +1,5 @@
 let markdownIt = require("markdown-it");
-let markdownItKatex = require("@iktakahiro/markdown-it-katex");
+let markdownItKatex = require("@vscode/markdown-it-katex").default;
 let markdownItFootnote = require("markdown-it-footnote");
 const markdownItAnchor = require("markdown-it-anchor");
 const markdownItAttrs = require("markdown-it-attrs");

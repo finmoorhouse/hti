@@ -7,7 +7,6 @@ path: "amplify-grantees"
 
 <div class="episode-image_variable max-200">
 
-<!-- ![Share image](../images/grants/megaphone.png) -->
 
 </div>
 

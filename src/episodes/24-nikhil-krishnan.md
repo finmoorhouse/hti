@@ -108,13 +108,13 @@ Russell’s proposes an alternative to the ‘pointing’ view of definite descr
 This is better, but (2) is still ‘pointing’ to something; and pointing is vague and problematic. Here’s an improvement:
 
 1. There’s exactly one $F$;
-2. All $F$s are $G$.
+2. All $F\text{s}$ are $G$.
 
-This would be a weird thing to actually say, but notice that if there really is just one $F$, then “all $F$s are $G$” is true exactly when “the $F$ is $G$” is true. And no more pointing — progress! We might break the first sentence down further:
+This would be a weird thing to actually say, but notice that if there really is just one $F$, then “all $F\text{s}$ are $G$” is true exactly when “the $F$ is $G$” is true. And no more pointing — progress! We might break the first sentence down further:
 
 1. There’s at least one $F$;
 2. There’s at most one $F$;
-3. All $F$s are $G$.
+3. All $F\text{s}$ are $G$.
 
 Take a moment to consider how this would 'translate' sentences like "the spotty dog likes to bark", and "the present king of France is bald". Just for fun, here's how Russell's analysis of definite descriptions gets expressed in symbolic notation —
 

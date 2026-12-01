@@ -1,5 +1,4 @@
-const matter = require("gray-matter");
-const fs = require("fs");
+const site = require("../src/_data/site.js");
 
 function cloudBG(content, path) {
   const cloudinaryPrefix =
@@ -30,9 +29,9 @@ function cloudImage(
 ) {
   const cloudinaryPrefix =
     "https://res.cloudinary.com/hear-this-idea/image/upload/";
-  const str = fs.readFileSync(this.page.inputPath, "utf8");
-  // Reading the file to get the 'number' frontmatter field.
-  const data = matter(str).data;
+  // Episode images live under episodes/<number>/ on Cloudinary. Read the
+  // page's `number` front matter from the template context.
+  const data = this.ctx?.environments ?? this.ctx ?? {};
   const episodePrefix = data.number ? `episodes/${data.number}/` : "";
   // Create a link to the original size image
   const originalSizeUrl = `${cloudinaryPrefix}${episodePrefix}${path}`;
@@ -54,7 +53,7 @@ function cloudImage(
     sizes="${sizes}"
     style="${style}" 
     class="font-sans text-sm bg-flint-400 bg-slate-100 dark:bg-flexoki-950 min-h-4"
-    alt="(Image) ${alt}"></a>`;
+    alt="${String(alt).replace(/"/g, "&quot;")}"></a>`;
   if (caption) {
     const sourceElement = source
       ? ` • <a target="_blank" href="${source}" class="m-0 p-0">Source</a>`
@@ -76,7 +75,18 @@ function cloudImageSrc(src) {
   return `${cloudinaryPrefix}w_1000,c_fill,g_auto,q_auto:good/f_auto/${src}`;
 }
 
+// Absolute URL for an episode's social share image (og:image etc.).
+// Bare filenames are served from Cloudinary, scaled down to at most 1200px
+// wide (no cropping, so text on designed cards survives) and as JPEG.
+function shareImageUrl(featuredImage, number) {
+  if (!featuredImage) return `${site.url}/share/hti-share.jpg`;
+  if (/^https?:\/\//.test(featuredImage)) return featuredImage;
+  const publicId = String(featuredImage).replace(/\.[a-z0-9]+$/i, "");
+  return `https://res.cloudinary.com/hear-this-idea/image/upload/c_limit,w_1200,q_auto:good/episodes/${number}/${publicId}.jpg`;
+}
+
 module.exports = {
+  shareImageUrl,
   cloudBG,
   cloudFeaturedImage,
   cloudImage,
