@@ -15,7 +15,7 @@ path: grants
 
 </div>
 
-Amplify is a program aiming to make grants to podcasts and other creative media projects that spread ideas to help humanity navigate this century. **The first round of applications for Amplify has closed**, and we announced the grantees in March 2023. We'll announce if we plan on running another round.
+Amplify is a program aiming to make grants to podcasts and other creative media projects that spread ideas to help humanity navigate this century. **Amplify ran one round of grants, and we announced the grantees in March 2023.** We don't plan to run another round. The rest of this page is kept for reference.
 
 <a href='/amplify-grantees' class="no-underline bg-gold-400 font-sans outline-gold-500 outline-[3px] m-6 px-5 py-3 rounded-lg inline-block hover:outline outline-offset-[-3px]">
 See the grantees →
@@ -32,9 +32,7 @@ We want to amplify ideas associated with [effective altruism](https://www.effect
 
 We’re excited to support projects (new and existing) in English **and other languages** — sharing important ideas with new, global, audiences. 
 
-Although the first round of applications has closed, you can express interest in future rounds by [following this link](https://tally.so/r/mODJZk).
-
-The rest of this page explains more details about why we're running this program, and what we were looking to support.
+The rest of this page explains why we ran this program, and what we were looking to support.
 
 ## We want to support podcasts and other media with a plan for impact
 
