@@ -11,7 +11,7 @@ status: "live"
 tags: [episodes]
 ---
 
-[Guive Assadi](https://www.governance.ai/team/guive-assadi) is a Research Scholar at the [Center for the Governance of AI](https://www.governance.ai). Guive’s research focuses on the conceptual clarification of, and  prioritisation among, potential risks posed by emerging technologies. He holds a master’s in history from Cambridge University, and a bachelor’s from UC Berkeley.
+[Guive Assadi](https://web.archive.org/web/20230609111248/https://www.governance.ai/team/guive-assadi) is a Research Scholar at the [Center for the Governance of AI](https://www.governance.ai). Guive’s research focuses on the conceptual clarification of, and  prioritisation among, potential risks posed by emerging technologies. He holds a master’s in history from Cambridge University, and a bachelor’s from UC Berkeley.
 
 
 {% image "guive.jpg" "small" %}
@@ -34,7 +34,7 @@ In this episode,, we discuss Guive's paper, ['Will Humanity Choose Its Future?']
 
 ## Guive's recommended reading
 
-* ['Rationalist Explanations for War'](https://web.stanford.edu/group/fearon-research/cgi-bin/wordpress/wp-content/uploads/2013/10/Rationalist-Explanations-for-War.pdf) by James D. Fearon
+* ['Rationalist Explanations for War'](https://web.archive.org/web/20230624044835/https://web.stanford.edu/group/fearon-research/cgi-bin/wordpress/wp-content/uploads/2013/10/Rationalist-Explanations-for-War.pdf) by James D. Fearon
 * [Meditations on Moloch](https://slatestarcodex.com/2014/07/30/meditations-on-moloch/) by Scott Alexander
 * *[The Age of Em](https://ageofem.com/)* by Robin Hanson
 * [What is a Singleton?](https://nickbostrom.com/fut/singleton) By Nick Bostrom
@@ -54,7 +54,7 @@ In this episode,, we discuss Guive's paper, ['Will Humanity Choose Its Future?']
 
 **Fin 00:06**
 
-Hey, this is [Hear This Idea](https://hearthisidea.com/). In this episode, I spoke with [Guive Assadi](https://www.governance.ai/team/guive-assadi). Guive is a research scholar at the [Centre for the Governance of AI](https://www.governance.ai/) in Oxford, and his work focuses on conceptually clarifying risks posed by emerging technologies. And in particular, we spoke about Guive's recent paper titled “[Will Humanity Choose its Future?](https://philarchive.org/rec/ASSWHC)”.
+Hey, this is [Hear This Idea](https://hearthisidea.com/). In this episode, I spoke with [Guive Assadi](https://web.archive.org/web/20230609111248/https://www.governance.ai/team/guive-assadi). Guive is a research scholar at the [Centre for the Governance of AI](https://www.governance.ai/) in Oxford, and his work focuses on conceptually clarifying risks posed by emerging technologies. And in particular, we spoke about Guive's recent paper titled “[Will Humanity Choose its Future?](https://philarchive.org/rec/ASSWHC)”.
 
 So, when you're thinking about how humanity's future could turn out, you might imagine a few different cases. Maybe humans will go extinct relatively soon. Maybe the world ends up being controlled by nonhuman systems like goal directed AI. Or maybe the future is meaningfully determined by humans and their values, for better or worse. But Guive is interested in futures where we end up in a world that wasn't deliberately chosen by anyone.
 

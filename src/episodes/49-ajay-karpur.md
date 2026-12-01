@@ -12,9 +12,9 @@ google: https://podcasts.google.com/feed/aHR0cHM6Ly9waW5lY2FzdC5jb20vZmVlZC9oZWF
 spotify: https://open.spotify.com/episode/3qSldSU2hVpgKwHWCEutyD?si=7gHqdjXRQJqNy7GCNsqIgw
 apple: https://podcasts.apple.com/us/podcast/ajay-karpur-on-metagenomic-sequencing/id1496501781?i=1000566463813
 ---
-[Ajay Karpur](https://www.ajaykarpur.com/about/) is an engineer and entrepreneur working on projects related to biosecurity. He's hoping to start tweeting again soon, at [@ajaykarpur](https://twitter.com/ajaykarpur).
+Ajay Karpur is an engineer and entrepreneur working on projects related to biosecurity. He's hoping to start tweeting again soon, at [@ajaykarpur](https://twitter.com/ajaykarpur).
 
-Joining as a guest co-host on this episode was [Janvi Ahuja](https://www.fhi.ox.ac.uk/team/janvi-ahuja/), who is a PhD student in computational biology at Oxford University, an affiliate with the Future of Humanity Institute, and since recording this interview, part of the Johns Hopkins Centre for Health Security [‘Emerging Leaders in Biosecurity’](https://www.centerforhealthsecurity.org/our-work/emergingbioleaders/) program. She's tweeting at [@jn_ahuja](https://twitter.com/jn_ahuja)
+Joining as a guest co-host on this episode was [Janvi Ahuja](https://web.archive.org/web/20220703020104/https://www.fhi.ox.ac.uk/team/janvi-ahuja/), who is a PhD student in computational biology at Oxford University, an affiliate with the Future of Humanity Institute, and since recording this interview, part of the Johns Hopkins Centre for Health Security [‘Emerging Leaders in Biosecurity’](https://www.centerforhealthsecurity.org/our-work/emergingbioleaders/) program. She's tweeting at [@jn_ahuja](https://twitter.com/jn_ahuja)
 
 <div class="episode-image_variable max-400">
 
@@ -40,9 +40,9 @@ In our conversation, we discuss:
 
 ## Resources
 
-* The [Secure DNA project](https://www.securedna.org/main-en) (predictive sequencing)
+* The [Secure DNA project](https://web.archive.org/web/20220703152039/https://www.securedna.org/main-en) (predictive sequencing)
 * The [Nucleic Acid Observatory](https://www.naobservatory.org/) (environmental sequencing)
-* [Oxford Nanopore](https://nanoporetech.com/) — a large sequencing company which developed the [Voltrax](https://nanoporetech.com/products/voltrax) system for automated sample preparation, and is working on the ‘[SmidgION](https://nanoporetech.com/products/smidgion)’, for portable DNA sequencing
+* [Oxford Nanopore](https://nanoporetech.com/) — a large sequencing company which developed the [Voltrax](https://web.archive.org/web/20220608091036/https://nanoporetech.com/products/voltrax) system for automated sample preparation, and is working on the ‘[SmidgION](https://web.archive.org/web/20220528072939/https://nanoporetech.com/products/smidgion)’, for portable DNA sequencing
 * [DARPA](https://www.darpa.mil/) — the Defence Advanced Research Project Agency — runs programmes including the ‘[Pandemic Prevention Platform](https://www.darpa.mil/program/pandemic-prevention-platform)’, and the ‘[Nucleic Acids On-demand Worldwide](https://www.darpa.mil/program/nucleic-acids-on-demand-worldwide)’, focused on mobile, forward deployed medical countermeasure development capabilities. Its intelligence focused equivalent is ‘IARPA’; the [Intelligence Advanced Research Projects Activity](https://www.iarpa.gov/)
 * The [Small Business Administration](https://www.sba.gov/) in the US provides research grants via the [SBIR and STTR](https://www.sbir.gov/about) programmes (‘Small Business Innovation Research’ and ‘Small Business Technology Transfer’)
 * [Schmidt Futures](https://www.schmidtfutures.com/) is a ‘fast moving, mission driven’ philanthropic initiative tackling research projects ‘to solve specific hard problems in science and society’. [Convergent Research](https://www.convergentresearch.org/) is a project working on advancing Focused Research Organisations, and is supported by Schmidt Futures.
@@ -166,7 +166,7 @@ Yeah, got it. So I guess one thing I'm wondering is: in either case, whether I'm
 
 **Ajay 10:09** 
 
-Yeah. So there are a number of tools that allow you to take a genetic sequence and predict its function. And there are a couple of projects out there right now. For example, the [Secure DNA project](https://www.securedna.org/main-en) out of Kevin Esvelt’s lab, working on providing this kind of predictive capability in a safe and secure way.
+Yeah. So there are a number of tools that allow you to take a genetic sequence and predict its function. And there are a couple of projects out there right now. For example, the [Secure DNA project](https://web.archive.org/web/20220703152039/https://www.securedna.org/main-en) out of Kevin Esvelt’s lab, working on providing this kind of predictive capability in a safe and secure way.
 
 **Fin 10:34**  
 
@@ -240,7 +240,7 @@ And is there a reason this kind of work hasn't been done before?
 
 **Ajay 21:47**
 
-You know, it's a good question. I think probably some of this work has been done in the R&D labs of some of these larger sequencing companies. For example, [Oxford Nanopore](https://nanoporetech.com/) has developed the [Voltrax](https://nanoporetech.com/products/voltrax) system for automated sample preparation. I know there have been folks who've been thinking about completely integrated devices. I guess the problem we're trying to solve, though, is one that not a lot of sequencing companies are tackling. Most of the sequencing industry is driven by [oncology](https://en.wikipedia.org/wiki/Oncology), and it also assumes that you have some sort of centralised sequencing operation, and so those kinds of constraints drive technology development in a slightly different direction. Whereas what we're thinking about is ubiquitous, highly distributed sequencing for pathogens, which is a slightly different use case, and has potentially different implications for what pieces of the technology need to be accelerated.
+You know, it's a good question. I think probably some of this work has been done in the R&D labs of some of these larger sequencing companies. For example, [Oxford Nanopore](https://nanoporetech.com/) has developed the [Voltrax](https://web.archive.org/web/20220608091036/https://nanoporetech.com/products/voltrax) system for automated sample preparation. I know there have been folks who've been thinking about completely integrated devices. I guess the problem we're trying to solve, though, is one that not a lot of sequencing companies are tackling. Most of the sequencing industry is driven by [oncology](https://en.wikipedia.org/wiki/Oncology), and it also assumes that you have some sort of centralised sequencing operation, and so those kinds of constraints drive technology development in a slightly different direction. Whereas what we're thinking about is ubiquitous, highly distributed sequencing for pathogens, which is a slightly different use case, and has potentially different implications for what pieces of the technology need to be accelerated.
 
 **Janvi 23:00** 
 
@@ -384,7 +384,7 @@ Yeah, I definitely would absolutely echo that. I think as much as possible we wa
 
 **Janvi 38:30** 
 
-Yeah. And then also in the far future, there's a fun idea of having individuals doing their own metagenomic sequencing. One cool piece of technology that Oxford Nanopore Technologies has right now is called the ‘[SmidgION](https://nanoporetech.com/products/smidgion)’, which is this little sequencer that you attach onto your phone, and I think this is the idea of something that they want to develop. And yeah, I think having people passively testing themselves constantly is like also an idea I think we're really excited about.
+Yeah. And then also in the far future, there's a fun idea of having individuals doing their own metagenomic sequencing. One cool piece of technology that Oxford Nanopore Technologies has right now is called the ‘[SmidgION](https://web.archive.org/web/20220528072939/https://nanoporetech.com/products/smidgion)’, which is this little sequencer that you attach onto your phone, and I think this is the idea of something that they want to develop. And yeah, I think having people passively testing themselves constantly is like also an idea I think we're really excited about.
 
 ### Research funding
 

@@ -92,11 +92,11 @@ Technologies mentioned --
 * [Food Systems Handbook](https://www.foodsystemshandbook.org/)
 * [Open Source Appropriate Technology](https://www.appropedia.org/Welcome_to_Appropedia)
 * Organisations and reports:
-	* Hydrogen-consuming microbes: [Avecom](https://avecom.be/), [NovoNutrients](https://www.novonutrients.com/), and [Solar Foods](https://solarfoods.fi/) (see also ALLFED's [report](https://allfed.info/images/pdfs/preprint.pdf))
-	* Seaweed: [Sustainable Seaweed](https://www.sustainableseaweed.co.uk/) and [Trophic](https://gfi.org/researchgrants/using-red-seaweed-protein-for-plant-based-meat/)
+	* Hydrogen-consuming microbes: [Avecom](https://avecom.be/), [NovoNutrients](https://web.archive.org/web/20220104173922/https://www.novonutrients.com/), and [Solar Foods](https://solarfoods.fi/) (see also ALLFED's [report](https://web.archive.org/web/20220105043008/https://allfed.info/images/pdfs/preprint.pdf))
+	* Seaweed: [Sustainable Seaweed](https://web.archive.org/web/20220117103750/https://www.sustainableseaweed.co.uk/) and [Trophic](https://gfi.org/researchgrants/using-red-seaweed-protein-for-plant-based-meat/)
 	* Protein from methane: [Calysta](https://www.calysta.com/) and [Unibio](https://www.unibio.dk/)
-	* Fat from petroleum: ALLFED's [report](https://allfed.info/images/pdfs/synthetic.pdf)
-	* Paper mills into sugar factories: ALLFED's [report](https://allfed.info/images/pdfs/rapid_repurposing.pdf)
+	* Fat from petroleum: ALLFED's [report](https://web.archive.org/web/20220105042946/https://allfed.info/images/pdfs/synthetic.pdf)
+	* Paper mills into sugar factories: ALLFED's [report](https://web.archive.org/web/20220105043020/https://allfed.info/images/pdfs/rapid_repurposing.pdf)
 * Our [interview](https://hearthisidea.com/episodes/armond/) with Armond Cohen on scaling up new (renewable) technologies
 
 ## Improving food efficiency and minimising waste
@@ -134,5 +134,5 @@ Technologies mentioned --
 
 ### Further Reading
 - [2007-2008 world food price crisis](https://en.wikipedia.org/wiki/2007%E2%80%932008_world_food_price_crisis)
-- ALLFED's Covid [response](https://allfed.info/covid-19-response) and [article](https://www.atlanticcouncil.org/blogs/geotech-cues/mitigating-the-impacts-of-global-food-crises-associated-with-covid-19/) (example of cooperation threatening to break down)
+- ALLFED's Covid [response](https://web.archive.org/web/20220105042938/https://allfed.info/covid-19-response) and [article](https://www.atlanticcouncil.org/blogs/geotech-cues/mitigating-the-impacts-of-global-food-crises-associated-with-covid-19/) (example of cooperation threatening to break down)
 

@@ -68,7 +68,7 @@ As well as the direct donations from the pro athletes who initially sign up, the
 
 > I do think one of the weaknesses at the moment of EA is just how unheard-of it is. It's such a fantastic idea — it's almost a no-brainer [...] that idea should be as mainstream as we can possibly make it.
 
-<!--<script type="text/javascript" src="https://ssl.gstatic.com/trends_nrtr/2431_RC04/embed_loader.js"></script> <script type="text/javascript"> trends.embed.renderExploreWidget("TIMESERIES", {"comparisonItem":[{"keyword":"Effective Altruism","geo":"","time":"today 5-y"},{"keyword":"Animal Shelter","geo":"","time":"today 5-y"}],"category":0,"property":""}, {"exploreQuery":"date=today%205-y&q=Effective%20Altruism,Animal%20Shelter","guestPath":"https://trends.google.com:443/trends/embed/"}); </script>-->
+<!--<script type="text/javascript" src="https://web.archive.org/web/20210209144202/https://ssl.gstatic.com/trends_nrtr/2431_RC04/embed_loader.js"></script> <script type="text/javascript"> trends.embed.renderExploreWidget("TIMESERIES", {"comparisonItem":[{"keyword":"Effective Altruism","geo":"","time":"today 5-y"},{"keyword":"Animal Shelter","geo":"","time":"today 5-y"}],"category":0,"property":""}, {"exploreQuery":"date=today%205-y&q=Effective%20Altruism,Animal%20Shelter","guestPath":"https://trends.google.com:443/trends/embed/"}); </script>-->
 
 So, in late 2020, Marcus founded High Impact Athletes. The mission statement is to "connect athletes and the general public with the most effective, evidence-based non-profits in the world."
 
@@ -265,7 +265,7 @@ Thank you very much to Marcus Daniell for his time.
 ## Resources
 
 - The [High Impact Athletes](https://highimpactathletes.org/) website
-- [HIA job listing for Director of Operations](https://highimpactathletes.org/jobs)
+- [HIA job listing for Director of Operations](https://web.archive.org/web/20210122170903/https://highimpactathletes.org/jobs)
 - [Peter Singer teaches Effective Altruism](https://www.coursera.org/learn/altruism) on Coursera
 - [Simon Hampton chats Charity, Covid and Competition with Marcus Daniell](https://youtu.be/a1FBsvLmGBU)
 - [High Impact Athletes](https://twitter.com/HIAorg) on Twitter

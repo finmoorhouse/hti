@@ -114,7 +114,7 @@ Likewise, consider the "crowding-out problem", whereby some philanthropists only
 
 > If the person you are crowding out is also someone who cares about giving effectively, and they will fund something else that is effective, then that is not a problem.
 
-Luke talks about how he thus splits up his donations between "gold standard" charities, which have a large amount of evidence behind them, and "taking bets" with more risky charities, which have potentially large but uncertain pay-offs. The latter tend not to receive much attention outside EA circles, precisely because they are risky and niche. There are several [EA funds](https://app.effectivealtruism.org/funds/), run by expert grant-makers, that help pool individuals donations to these.
+Luke talks about how he thus splits up his donations between "gold standard" charities, which have a large amount of evidence behind them, and "taking bets" with more risky charities, which have potentially large but uncertain pay-offs. The latter tend not to receive much attention outside EA circles, precisely because they are risky and niche. There are several [EA funds](https://funds.effectivealtruism.org/), run by expert grant-makers, that help pool individuals donations to these.
 
 ### Changing the giving culture
 
@@ -208,7 +208,7 @@ A great demonstration of these biased perceptions of the world is provided by th
 
 ##### Source: https://www.gapminder.org/ignorance/gms/
 
-Before reading on, you can take the test yourself [here](https://forms.gapminder.org/s3/test-2018). Spoiler alert!
+Before reading on, you can take the test yourself [here](https://web.archive.org/web/20201123223212/https://forms.gapminder.org/s3/test-2018). Spoiler alert!
 
 It turned out that responses were biased in the direction of *pessimism* about the state of the world. For instance, the first question asks, "In the last 20 years the proportion of people living in extreme poverty worldwide, has...?". The options are:
 
@@ -256,7 +256,7 @@ For a deep dive into this topic, check out Joseph Henrich's *[The WEIRDest Peopl
 
 This representative sampling issue is also becoming increasingly important in Machine Learning. AI systems require an underlying training data from which it can learn. This in turn requires some for of human-labelling. Think of the reCaptcha asking you to label cars to prove "I'm not a robot"; that's [helping Google to build machine learning datasets](https://www.google.com/recaptcha/about/) to train self-driving cars.
 
-Spotting cars is pretty straightforward. But as problems become harder, such as labelling fake news or identifying images, this will embody a degree of subjectivity. In doing so, AI will internalise all the biases  in the data and the people who labelled it. As [Crawford & Paglen (2019)](https://www.excavating.ai/) point out that this is a real problem: Who gets to decide what images AI will classify as "losers" or "sluts"? We can look at Google's infamous [gorilla problem](https://www.theverge.com/2018/1/12/16882408/google-racist-gorillas-photo-recognition-algorithm-ai) as an extreme example of this going wrong. As [Nooscope.ai](http://nooscope.ai) points out, most AI seems to originate from corporations and universities in the Global North, but underlying this are crowdsourcing platforms, like Amazon's Mechanical Turk. And these in turn rely on cheap labour from the Global South ([at $2/hour](https://arxiv.org/ftp/arxiv/papers/1712/1712.05796.pdf)), who have a clear incentive to work quickly rather than thoroughly.
+Spotting cars is pretty straightforward. But as problems become harder, such as labelling fake news or identifying images, this will embody a degree of subjectivity. In doing so, AI will internalise all the biases  in the data and the people who labelled it. As [Crawford & Paglen (2019)](https://www.excavating.ai/) point out that this is a real problem: Who gets to decide what images AI will classify as "losers" or "sluts"? We can look at Google's infamous [gorilla problem](https://www.theverge.com/2018/1/12/16882408/google-racist-gorillas-photo-recognition-algorithm-ai) as an extreme example of this going wrong. As [Nooscope.ai](http://nooscope.ai) points out, most AI seems to originate from corporations and universities in the Global North, but underlying this are crowdsourcing platforms, like Amazon's Mechanical Turk. And these in turn rely on cheap labour from the Global South ([at $2/hour](https://web.archive.org/web/20201114013200/https://arxiv.org/ftp/arxiv/papers/1712/1712.05796.pdf)), who have a clear incentive to work quickly rather than thoroughly.
 
 > "Raw data does not exist, as it is dependent on human labour, personal data, and social behaviours that accrue over long periods, through extended networks and controversial taxonomies" — [Nooscope.ai](http://nooscope.ai)
 

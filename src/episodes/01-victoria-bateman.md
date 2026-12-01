@@ -43,13 +43,13 @@ Victoria Bateman's book recommendations:
 
 [00:07:10] Another reason growth may be threatened is because inventing more and more new machines to make more productive is much more difficult than we are often led to believe. For example, Robert Gordon argues in "[The Rise and Fall of American Growth](https://press.princeton.edu/books/hardcover/9780691147727/the-rise-and-fall-of-american-growth)" that the revolution in computer technology is much less productive than expected. In "[Why Nations Fail](http://whynationsfail.com/)", Daron Acemoglu and James Robinson note that one challenge is that 'extractive institutions' hinder innovations as this would hurt the rents of vested interests.
 
-[00:08:48]  Another important thing to consider is that economic growth no longer ensures that everyone in society will be better of. Milanovic unpacks recent trends in inequality in his book "[Global Inequality: A New Approach](https://www.hup.harvard.edu/catalog.php?isbn=9780674737136)" whilst Walter Schneidel argues in "The Great Leveler" that the only times we have seen reductions in inequality during human history have been following violent shocks.
+[00:08:48]  Another important thing to consider is that economic growth no longer ensures that everyone in society will be better of. Milanovic unpacks recent trends in inequality in his book "[Global Inequality: A New Approach](https://web.archive.org/web/20191223074135/https://www.hup.harvard.edu/catalog.php?isbn=9780674737136)" whilst Walter Schneidel argues in "The Great Leveler" that the only times we have seen reductions in inequality during human history have been following violent shocks.
 
 ## Investigating the causes of the Industrial Revolution
 
 > From the perspective of the modern-day, we tend to look back at history and assume that “the West has always been best” [...] However, **this commonly accepted story is nothing but a myth**.
 >
-> -- "[The Changing Axis of Economic Power in the Early Modern Period](https://lif.blob.core.windows.net/lif/docs/default-source/publications/an-introduction-to-the-history-of-capitalism-600-1900-ad.pdf?sfvrsn=4)" by Victoria Bateman (2016)
+> -- "[The Changing Axis of Economic Power in the Early Modern Period](https://web.archive.org/web/20210327035244/https://lif.blob.core.windows.net/lif/docs/default-source/publications/an-introduction-to-the-history-of-capitalism-600-1900-ad.pdf?sfvrsn=4)" by Victoria Bateman (2016)
 
 [10:00] From a historical perspective, Britain was an unlikely place for the Industrial Revolution to begin. Identifying the underlying causes is hence incredibly interesting.
 
@@ -67,7 +67,7 @@ For more discussion about the special role that coal played in the Industrial Re
 
 [25:20] However, Allen's argument is far from uncontroversial. In particular, there is much debate about whether it is accurate to say that Britain had significantly higher wages than elsewhere. For example, Humphries (2010) notes in "[Childhood and Child Labour in the British Industrial Revolution](https://www.cambridge.org/core/books/childhood-and-child-labour-in-the-british-industrial-revolution/552A7B5B3F79D65220920F2DE3113D2E)" that much of the Industrial Revolution relied on cheap labour in the form of child workers. This is fundamentally at odds with the 'high wage argument'.
 
-Resolving this question is difficult because measuring real wages from hundreds of years ago is difficult, requiring data on wages and cost of living. For Allen's (2015) rebuttal see "[The High Wage Economy and the Industrial Revolution: A Restatement](https://www.economics.ox.ac.uk/oxford-economic-and-social-history-working-papers/the-high-wage-economy-and-the-industrial-revolution-a-restatement)".
+Resolving this question is difficult because measuring real wages from hundreds of years ago is difficult, requiring data on wages and cost of living. For Allen's (2015) rebuttal see "[The High Wage Economy and the Industrial Revolution: A Restatement](https://web.archive.org/web/20191003055641/https://www.economics.ox.ac.uk/oxford-economic-and-social-history-working-papers/the-high-wage-economy-and-the-industrial-revolution-a-restatement)".
 
 ## Fertility, female empowerment, and economic growth
 

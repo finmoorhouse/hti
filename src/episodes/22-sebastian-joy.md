@@ -146,16 +146,16 @@ Source: [Vox](https://www.vox.com/future-perfect/2019/4/4/18285986/robot-animal-
 Looking at what Pro Veg does, we see five main areas of action:
 
 - **Plant and food cultivation** — This includes the [New Food Conference](https://www.forbes.com/sites/denizgulsoken/2019/04/04/slaughter-free-food-is-the-new-and-the-now-way-of-feeding-the-world/#59c1f1487321), which showcases meat-based alternative worldwide;
-- **Corporate engagement** — e.g. launching the [V-Label](https://proveg.com/v-label/), which helps consumers identify vegan and vegetarian products;
+- **Corporate engagement** — e.g. launching the [V-Label](https://web.archive.org/web/20210307122252/https://proveg.com/v-label/), which helps consumers identify vegan and vegetarian products;
 - **Policy and advocacy** — e.g. successfully pushing against the infamous [Veggie Burger Ban](https://www.independent.co.uk/news/world/europe/eu-ban-veggie-burgers-campaign-disks-name-change-european-parliament-a8912116.html) in 2019;
 - **Movement building** — Including the [Pro Veg Incubator](https://www.notion.so/Sebastian-Joy-def5602f67a64dba929f9c575feabcde), which helped over 40 start-ups across the world, as well as the [50by40](https://50by40.org/) international alliance;
 - **Public Education and Media** — e.g. the "[Plant-Powered Pupils](https://www.businesswire.com/news/home/20181211005473/en/United-Nations-Climate-Action-Award-Germany-Time)" initiative in Germany, which helped raise awareness amongst school children.
 
-For more on ProVeg's actions, we recommend checking their [website](https://proveg.com/what-we-do/) and [Wikipedia page](https://en.wikipedia.org/wiki/ProVeg_International). Animal Charity Evaluators (who we interviewed in a [previous episode](http://hearthisidea.com/episodes/ace/)) also conducted a [comprehensive review](https://animalcharityevaluators.org/charity-review/proveg/#comprehensive-review) of ProVeg in 2018.
+For more on ProVeg's actions, we recommend checking their [website](https://proveg.com/what-we-do/) and [Wikipedia page](https://en.wikipedia.org/wiki/ProVeg_International). Animal Charity Evaluators (who we interviewed in a [previous episode](http://hearthisidea.com/episodes/ace/)) also conducted a [comprehensive review](https://web.archive.org/web/20201112031022/https://animalcharityevaluators.org/charity-review/proveg/#comprehensive-review) of ProVeg in 2018.
 
 {% image "proveg-ace.png" "ProVeg theory of change" %}
 
-Source: [Animal Charity Evaluators](https://animalcharityevaluators.org/charity-review/proveg/#comprehensive-review)
+Source: [Animal Charity Evaluators](https://web.archive.org/web/20201112031022/https://animalcharityevaluators.org/charity-review/proveg/#comprehensive-review)
 
 ## Corporate Engagement
 
@@ -231,7 +231,7 @@ We hope that our mini-series on animal advocacy has inspired some of our listene
 
 ### Other awesome positions (full-time)
 
-- **[Animal Advocacy Careers](http://www.animaladvocacycareers.org/)** — If you are thinking of pursuing a career in animal advocacy, this is one of the best resources out there. They have a continually updating job-board and offer [career-advice](https://www.animaladvocacycareers.org/careers-advice) as well as an [introductory course](https://www.animaladvocacycareers.org/course).
+- **[Animal Advocacy Careers](http://www.animaladvocacycareers.org/)** — If you are thinking of pursuing a career in animal advocacy, this is one of the best resources out there. They have a continually updating job-board and offer [career-advice](https://web.archive.org/web/20201202054812/https://www.animaladvocacycareers.org/careers-advice) as well as an [introductory course](https://www.animaladvocacycareers.org/course).
 
 - **[Faunalytics](https://faunalytics.org/)** — If you are in academia and want to support animal advocacy through your research, this is a great resource (including for undergrad dissertations!). Not only do they have a [library](https://faunalytics.org/library/) of the existing literature (see also our [ACE write-up](https://hearthisidea.com/episodes/ace#areas-for-potential-work) on this), they also offer [one-on-one support](http://faunalytics.org/ask-us) to help you find data and design your study.
 

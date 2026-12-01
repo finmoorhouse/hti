@@ -92,8 +92,8 @@ On the experiment with silly rules –
 - Koster et al. (2021) [Silly rules enhance learning of compliance and enforcement behavior in artificial agents](https://works.bepress.com/ghadfield/72/)
 - [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
 - [The Credit Assignment Problem](https://www.greaterwrong.com/posts/Ajcq9xWi2fmgn8RBJ/the-credit-assignment-problem)
-- Leibo et al. (2020) [Melting Pot: an evaluation suite for multi-agent reinforcement learning](https://deepmind.com/research/publications/2021/melting-pot)
-- Perolat et al. (2017) [A multi-agent reinforcement learning model of common-pool resource appropriation](https://deepmind.com/research/publications/2019/multi-agent-reinforcement-learning-model-common-pool-resource-appropriation)
+- Leibo et al. (2020) [Melting Pot: an evaluation suite for multi-agent reinforcement learning](https://web.archive.org/web/20210919230805/https://deepmind.com/research/publications/2021/melting-pot)
+- Perolat et al. (2017) [A multi-agent reinforcement learning model of common-pool resource appropriation](https://web.archive.org/web/20210921180650/https://deepmind.com/research/publications/2019/multi-agent-reinforcement-learning-model-common-pool-resource-appropriation)
 
 ## **Follow Gillian**
 

@@ -58,7 +58,7 @@ We discuss:
   * An Ed favourite: [You want to reduce the carbon footprint of your food? Focus on what you eat, not whether your food is local](https://ourworldindata.org/food-choice-vs-eating-local)
   * Another Ed favourite: [What are the carbon opportunity costs of our food?](https://ourworldindata.org/carbon-opportunity-costs-food)
   * Another Ed favourite: [How much economic growth is necessary to reduce global poverty substantially?](https://ourworldindata.org/poverty-minimum-growth-needed)
-* The website of [Edward Tufte](https://www.edwardtufte.com/tufte/)
+* The website of [Edward Tufte](https://www.edwardtufte.com/)
   * Edward Tufte's [*The Visual Display of Quantitative Information*](https://www.edwardtufte.com/tufte/books_vdqi)
 * Ideas of India podcast: [Rukmini Shrinivasan on What Data Can and Cannot Tell Us](https://ideasofindia.libsyn.com/rukmini-shrinivasan)
 * Jess Whittlestone and Jack Clarke, ['Why and How Governments Should Monitor AI Development'](https://arxiv.org/abs/2108.12427)
@@ -1615,7 +1615,7 @@ And in an ideal world, part of me thinks, ‘Why can't you have both?’ Or at l
 
 
 
-Or things which look a bit like code with the power of spreadsheets, or spreadsheets, which are as structured and legible, and linear as code. So [Guesstimate](https://docs.getguesstimate.com/) being an example of the second thing. And then another project from Korea, which I'm very excited about, which is [Squiggle](https://www.squiggle-lang.org/), this a programming language for making estimations where you have a lot of the tools that come in a spreadsheet, but just in a language.
+Or things which look a bit like code with the power of spreadsheets, or spreadsheets, which are as structured and legible, and linear as code. So [Guesstimate](https://docs.getguesstimate.com/) being an example of the second thing. And then another project from Korea, which I'm very excited about, which is [Squiggle](https://web.archive.org/web/20220430024227/https://www.squiggle-lang.org/), this a programming language for making estimations where you have a lot of the tools that come in a spreadsheet, but just in a language.
 
 
 

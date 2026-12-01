@@ -93,7 +93,7 @@ A frightening fact about drug addiction is that an addict can quit, and endure w
 
 1. [Dopamine reward prediction error coding](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826767/) by Wolfram Schultz
 2. [Drug Addiction: Updating Actions to Habits to Compulsions](https://www.ncbi.nlm.nih.gov/pubmed/16251991) by Barry J. Everitt and Trevor W. Robbins (plus its [follow-up](https://www.ncbi.nlm.nih.gov/pubmed/26253543)).
-3. [Compulsion and choice in addiction](https://lsa.umich.edu/psych/research&labs/berridge/publications/2017%20Holton%20&%20Berridge%20Compulsions%20&%20choice%20in%20addiction%20chapt.pdf) by Kent Berridge and Richard Holton
+3. [Compulsion and choice in addiction](https://web.archive.org/web/20191019033843/https://lsa.umich.edu/psych/research&labs/berridge/publications/2017%20Holton%20&%20Berridge%20Compulsions%20&%20choice%20in%20addiction%20chapt.pdf) by Kent Berridge and Richard Holton
 4. [Liking, Wanting and the Incentive-Sensitization Theory of Addiction](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5171207/) by Terry Robinson
 
 {% image "book-choices.jpg" "Reading recommendations" %}

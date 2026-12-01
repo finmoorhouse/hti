@@ -13,7 +13,7 @@ google: "https://tinyurl.com/539kwxhn"
 status: "live"
 ---
 
-Dr [Matthew Ives](https://www.oxfordmartin.ox.ac.uk/people/dr-matthew-ives/) is an economist and complex systems modeller currently working at Oxford University on the Oxford Martin [Post-Carbon Transition Programme](https://www.postcarbontransition.net/).
+Dr [Matthew Ives](https://web.archive.org/web/20210724193949/https://www.oxfordmartin.ox.ac.uk/people/dr-matthew-ives/) is an economist and complex systems modeller currently working at Oxford University on the Oxford Martin [Post-Carbon Transition Programme](https://www.postcarbontransition.net/).
 
 <div class="episode-image_variable max-600">
 
@@ -32,7 +32,7 @@ Thanks for listening! We'd love to hear what you thought about it — email us a
 
 - [Thinking in Systems: A Primer](https://www.goodreads.com/book/show/3828902-thinking-in-systems) by Donella H. Meadows and Diana Wright
 - [Energy Challenge](https://site.energychallenge.info/) by Matthew Ives et al.
-- [The Complexity Economics Revolution](https://static1.squarespace.com/static/54afc2eae4b0fb47dcb12dd5/t/60cb24cb4bcca0585fe38f3d/1623925964305/complexity+economics+revolution+intro+June+12+2021.pdf) (Chapter 1) by J. Doyne Farmer
+- [The Complexity Economics Revolution](https://web.archive.org/web/20220615080646/https://static1.squarespace.com/static/54afc2eae4b0fb47dcb12dd5/t/60cb24cb4bcca0585fe38f3d/1623925964305/complexity+economics+revolution+intro+June+12+2021.pdf) (Chapter 1) by J. Doyne Farmer
 
 <div className="bookshelf" > <Book url="https://www.goodreads.com/book/show/3828902-thinking-in-systems" image="book-matt-1" spineColor="#9dcd9f"/> <Book url="https://site.energychallenge.info/" image="book-matt-2" spineColor="#9ae9fe"/> <Book url="https://static1.squarespace.com/static/54afc2eae4b0fb47dcb12dd5/t/60cb24cb4bcca0585fe38f3d/1623925964305/complexity+economics+revolution+intro+June+12+2021.pdf" image="book-matt-3" spineColor="#ea6d62"/> </div><br/>
 

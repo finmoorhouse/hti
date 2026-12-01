@@ -88,4 +88,4 @@ If you want to part with your money, [here are some suggestions](/donate).
 
 Above all, this show was made possible by our amazing producer [Jason Cotrebil](https://audiolift.co/).
 
-Thanks also to [Claudia](https://www.linkedin.com/in/claudia-moorhouse-584077206/) for creating full transcripts of each episode, to [Jonas Kgomo](https://jonas-kgomo.github.io/) for helping improve a previous version of this website, and to [Type III Audio](https://preview.type3.audio/) for letting us use their audio player.
+Thanks also to [Claudia](https://www.linkedin.com/in/claudia-moorhouse-584077206/) for creating full transcripts of each episode, to [Jonas Kgomo](https://github.com/jonas-kgomo) for helping improve a previous version of this website, and to [Type III Audio](https://preview.type3.audio/) for letting us use their audio player.

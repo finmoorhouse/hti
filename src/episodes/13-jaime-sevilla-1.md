@@ -12,7 +12,7 @@ apple: ""
 google: ""
 status: "live"
 ---
-Jaime Sevilla Molina is a visiting researcher at the [Center for the Study of Existential Risk](https://www.cser.ac.uk/), and this year begins his PhD at the University of Aberdeen studying [Bayesian](https://www.lesswrong.com/posts/x7kL42bnATuaL4hrD/bayesian-reasoning-explained-like-you-re-five) [reasoning](https://arbital.com/p/bayes_rule/?l=1zq). Previously, he was a  Research Fellow at the [Future of Humanity Institute](https://www.fhi.ox.ac.uk/), and his academic background is in mathematics and computer science. We covered a lot of topics in this episode. First, we discuss how the social sciences infer causation from observed correlations, particularly in historical economic data. We apply this to a case study: [Nathan Nunn's](https://scholar.harvard.edu/nunn/home) et al.'s work investigating 'cultural persistence' mainly in the context of the slave trade. Next, we discuss forecasting: what it is and why it matters. Also — if it matters so much, why are good forecasting skills not more ubiquitous? Jaime finally walks us through an example of forecasting emerging technologies in quantum computing. This write-up summarises our conversation and includes links and references for more information.
+Jaime Sevilla Molina is a visiting researcher at the [Center for the Study of Existential Risk](https://www.cser.ac.uk/), and this year begins his PhD at the University of Aberdeen studying [Bayesian](https://www.lesswrong.com/posts/x7kL42bnATuaL4hrD/bayesian-reasoning-explained-like-you-re-five) [reasoning](https://arbital.com/p/bayes_rule/?l=1zq). Previously, he was a  Research Fellow at the [Future of Humanity Institute](https://web.archive.org/web/20200716233808/https://www.fhi.ox.ac.uk/), and his academic background is in mathematics and computer science. We covered a lot of topics in this episode. First, we discuss how the social sciences infer causation from observed correlations, particularly in historical economic data. We apply this to a case study: [Nathan Nunn's](https://scholar.harvard.edu/nunn/home) et al.'s work investigating 'cultural persistence' mainly in the context of the slave trade. Next, we discuss forecasting: what it is and why it matters. Also — if it matters so much, why are good forecasting skills not more ubiquitous? Jaime finally walks us through an example of forecasting emerging technologies in quantum computing. This write-up summarises our conversation and includes links and references for more information.
 
 ## Jaime’s Recommended Reading
 
@@ -354,7 +354,7 @@ Many of these are taken from the [Metaculus](https://www.metaculus.com) website,
 
 - [Guesstimate](https://www.getguesstimate.com/) is spreadsheet software for making probabilistic predictions.
 - If you think you have a good idea which experiments in social psychology will and will not replicate, you can try your hand at [Replication Markets](https://www.replicationmarkets.com/). Prizes to be won!
-- [Open Philanthropy](https://www.openphilanthropy.org/calibration) have a tool for testing and improving your forecast calibration. You will need to sign in.
+- [Open Philanthropy](https://web.archive.org/web/20201112011007/https://www.openphilanthropy.org/calibration) have a tool for testing and improving your forecast calibration. You will need to sign in.
 - Francis Diebold has collected some open textbooks and materials on forecasting [here](https://www.sas.upenn.edu/~fdiebold/Textbooks.html).
 - [AI Impacts](https://aiimpacts.org/evidence-on-good-forecasting-practices-from-the-good-judgment-project/) has a summary of evidence about good forecasting practices from the [Good Judgement Project](https://www.gjopen.com/).
 - [Forecasting: Principles and Practice](https://otexts.com/fpp2/index.html) is a free online introductory textbook to forecasting using R.
@@ -368,7 +368,7 @@ Many of these are taken from the [Metaculus](https://www.metaculus.com) website,
 - [minutephysics](https://www.youtube.com/watch?v=lvTqbM5Dq4Q) has a video on Shor's algorithm
 - [Robert Miles](https://www.youtube.com/watch?v=GSIDS_lvRv4) introduces public key cryptography
 - [3Blue1Brown](https://www.youtube.com/watch?v=spUNpyF58BY) explains Fourier transforms
-- [This lecture](http://www.quiprocone.org/Protected/Lecture_6.htm) by physicist David Deutsch on Grover's search algorithm may be useful
+- [This lecture](https://web.archive.org/web/20200219165451/http://www.quiprocone.org/Protected/Lecture_6.htm) by physicist David Deutsch on Grover's search algorithm may be useful
 - Jaime's has written up his own research on the [implications of quantum computing for artificial intelligence alignment research](https://arxiv.org/abs/1908.07613)
 - [Quantum Country](https://quantum.country/) is a free introduction to quantum computing and quantum mechanics using a spaced repetition approach.
 - [Quantum Computing Since Democritus](https://www.goodreads.com/book/show/17471298-quantum-computing-since-democritus) by Scott Aaronson provides an oblique and entertaining introduction to some ideas behind quantum computing.

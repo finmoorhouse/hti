@@ -28,7 +28,7 @@ In this episode we talked about open source the risks and benefits of open sourc
 
 {% aside %}
 
-**Minor correction:** on the definition of open source AI, Elizabeth referenced an older version of the [definition maintained by OSI](https://opensource.org/deepdive/drafts) (roughly [version 0.0.3](https://opensource.org/deepdive/drafts/the-open-source-ai-definition-draft-v-0-0-3)). The current OSI definition (0.0.8) now does a much better job of delineating between different model components. Definition 0.0.8 identifies which components must be downloadable to meet the open-source definition, and which components are optional.
+**Minor correction:** on the definition of open source AI, Elizabeth referenced an older version of the [definition maintained by OSI](https://opensource.org/deepdive/drafts) (roughly [version 0.0.3](https://web.archive.org/web/20240822180916/https://opensource.org/deepdive/drafts/the-open-source-ai-definition-draft-v-0-0-3)). The current OSI definition (0.0.8) now does a much better job of delineating between different model components. Definition 0.0.8 identifies which components must be downloadable to meet the open-source definition, and which components are optional.
 
 {% endaside %}
 
@@ -47,7 +47,7 @@ In this episode we talked about open source the risks and benefits of open sourc
 - [Vox article on open source AI risks and benefits](https://www.vox.com/future-perfect/2024/2/2/24058484/open-source-artificial-intelligence-ai-risk-meta-llama-2-chatgpt-openai-deepfake)
 - [Ajeya Cotra on open source AI](https://x.com/ajeya_cotra/status/1772859785639285211)
 - [The definitive story of "Information wants to be free"](https://medium.com/backchannel/the-definitive-story-of-information-wants-to-be-free-a8d95427641c)
-- [UK Government's INSPECT AI project](https://ukgovernmentbeis.github.io/inspect_ai/)
+- [UK Government's INSPECT AI project](https://inspect.aisi.org.uk/)
 - [NTIA receives over 300 comments on open-weight AI models](https://www.ntia.gov/federal-register-notice/2024/ntia-receives-more-300-comments-open-weight-ai-models)
 - [Mozilla Foundation: Technical readout of Columbia convening on openness and AI](https://foundation.mozilla.org/en/research/library/technical-readout-columbia-convening-on-openness-and-ai/)
 

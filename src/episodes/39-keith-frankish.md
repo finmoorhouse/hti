@@ -107,10 +107,10 @@ Also worth checking out:
 ### Further reading
 
 - [Panpsychism and the Depsychologization of Consciousness](https://philpapers.org/rec/FRAPAT-28) by Keith Frankish (2021)
-- [Report on Consciousness and Moral Patienthood](https://www.openphilanthropy.org/2017-report-consciousness-and-moral-patienthood) (2017 Open Philanthropy report)
+- [Report on Consciousness and Moral Patienthood](https://web.archive.org/web/20211125160219/https://www.openphilanthropy.org/2017-report-consciousness-and-moral-patienthood) (2017 Open Philanthropy report)
 - On empathy for robot dogs
   - [Are Soldiers Getting Too Emotionally Attached to War Robots?](https://www.vice.com/en/article/jppy8g/are-soldiers-getting-too-emotionally-attached-to-war-robots) (Vice)
-  - [You Feel Bad for This Robot, but Should You?](https://www.healthline.com/health-news/tech-how-will-making-friends-with-robots-change-society-092213) (Healthline)
+  - [You Feel Bad for This Robot, but Should You?](https://web.archive.org/web/20210926085647/https://www.healthline.com/health-news/tech-how-will-making-friends-with-robots-change-society-092213) (Healthline)
   - [Funerals for Fallen Robots](https://www.theatlantic.com/technology/archive/2013/09/funerals-for-fallen-robots/279861/) (Atlantic)
   - [Emotional attachment to robots could affect outcome on battlefield](https://www.washington.edu/news/2013/09/17/emotional-attachment-to-robots-could-affect-outcome-on-battlefield/)
 - [Are absent qualia impossible?](https://philpapers.org/rec/BLOAAQ) by Ned Block (1980)
@@ -122,7 +122,7 @@ Also worth checking out:
 - [*The Mind is Flat: The Illusion of Mental Depth and The Improvised Mind*](https://www.goodreads.com/en/book/show/36325702) by Nick Chater
 - [Keith Frankish](https://twitter.com/keithfrankish) on Twitter
 - [Keith's personal website](https://www.keithfrankish.com/)
-  - Including some [philosophical limericks](https://www.keithfrankish.com/limericks/)
+  - Including some [philosophical limericks](https://web.archive.org/web/20211017064741/https://www.keithfrankish.com/limericks/)
   - And some [dyspeptic definitions](https://www.keithfrankish.com/dyspeptic-definitions/)
 - [Keith's philosophy of mind podcast with Philip Goff](https://www.youtube.com/c/MindChat)
 

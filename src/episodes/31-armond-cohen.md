@@ -47,7 +47,7 @@ For extra credit:
 - [Toll from Coal](https://www.tollfromcoal.org/#/map/(title:none//detail:none//map:none/US)) infographic on air pollution deaths
 - Isiah Berlin's "[The hedgehog and the fox](https://www.blogs.hss.ed.ac.uk/crag/files/2016/06/the_hedgehog_and_the_fox-berlin.pdf)" essay
 - [Super hot rock geothermal](https://www.catf.us/wp-content/uploads/2019/06/Super-Hot-Rock-A-Renewable-Energy-Breakthrough.pdf) (see also [wiki](https://en.wikipedia.org/wiki/Enhanced_geothermal_system))
-- The [45Q tax credit](https://carboncapturecoalition.org/45q-legislation/) for Carbon Capture and Storage
+- The [45Q tax credit](https://web.archive.org/web/20230316014409/https://carboncapturecoalition.org/45q-legislation/) for Carbon Capture and Storage
 
 ## Further Reading
 

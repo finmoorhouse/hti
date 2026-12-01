@@ -281,7 +281,7 @@ One idea is 'post-publication peer review'. On this model, virtually all researc
 
 Another idea is to submit your research to a standard journal for peer review, but to also upload a 'preprint' version of your paper either to your personal website, or to an [open-access](https://en.wikipedia.org/wiki/Open_access) archive like [arXiv.org](https://arxiv.org/).
 
-Lastly, some journals have been established with the express purpose of publishing null results — such as the [International Journal of Negative & Null Results](https://www.journalnetwork.org/journals/international-journal-of-negative-and-null-results), the [Journal of Articles in Support of the Null Hypothesis](https://www.jasnh.com/), and the [Journal of Negative Results in BioMedicine](https://jnrbm.biomedcentral.com/). This is aimed at providing a counter-weight to the novelty bias in most established journals.
+Lastly, some journals have been established with the express purpose of publishing null results — such as the [International Journal of Negative & Null Results](https://web.archive.org/web/20210209121956/https://www.journalnetwork.org/journals/international-journal-of-negative-and-null-results), the [Journal of Articles in Support of the Null Hypothesis](https://www.jasnh.com/), and the [Journal of Negative Results in BioMedicine](https://jnrbm.biomedcentral.com/). This is aimed at providing a counter-weight to the novelty bias in most established journals.
 
 ### Should philosophy be accessible?
 
@@ -350,10 +350,10 @@ Thank you to Nikhil Krishnan for his time.
 - Nikhil's [personal website](https://nikhilkrishnan.org/)
 - Nikhil's [journalism and criticism](https://nikhilkrishnan.org/journalism/)
 - [Women in Parenthesis](https://www.womeninparenthesis.co.uk/) (information about Iris Murdoch, Elizabeth Anscombe, Philippa Foot, and Mary Midgley)
-  - [Iris Murdoch lifeline](https://www.womeninparenthesis.co.uk/iris-murdoch-timeline/)
-  - [Philippa Foot lifeline](https://www.womeninparenthesis.co.uk/philippa-foot-timeline/)
-  - [Mary Midgley lifeline](https://www.womeninparenthesis.co.uk/mary-midgley-timeline/)
-  - [Elizabeth Anscombe lifeline](https://www.womeninparenthesis.co.uk/elizabeth-anscombe-timeline/)
+  - [Iris Murdoch lifeline](https://web.archive.org/web/20210121115607/https://www.womeninparenthesis.co.uk/iris-murdoch-timeline/)
+  - [Philippa Foot lifeline](https://web.archive.org/web/20210121103151/https://www.womeninparenthesis.co.uk/philippa-foot-timeline/)
+  - [Mary Midgley lifeline](https://web.archive.org/web/20210121121841/https://www.womeninparenthesis.co.uk/mary-midgley-timeline/)
+  - [Elizabeth Anscombe lifeline](https://web.archive.org/web/20210121105357/https://www.womeninparenthesis.co.uk/elizabeth-anscombe-timeline/)
 - [Analysis](https://plato.stanford.edu/entries/analysis/) — Stanford Encyclopedia of Philosophy
 - [Vienna Circle](https://plato.stanford.edu/entries/vienna-circle/) — Stanford Encyclopedia of Philosophy
 - [Gottlob Frege](https://plato.stanford.edu/entries/frege/) — Stanford Encyclopedia of Philosophy

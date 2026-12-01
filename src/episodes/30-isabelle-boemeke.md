@@ -41,13 +41,13 @@ Thanks for listening! We'd love to hear what you thought about it — email us a
 
 - [TikTok](https://www.tiktok.com/@realisabelleboemeke) 🎥
 - [Instagram](https://www.instagram.com/isabelleboemeke/) 📷
-- [Isodope: a radical new voice for nuclear](https://energyforhumanity.org/en/top-ten-facts/isodope-a-radical-new-voice-for-nuclear/) — Energy for Humanity 📰
+- [Isodope: a radical new voice for nuclear](https://web.archive.org/web/20210617043915/https://energyforhumanity.org/en/top-ten-facts/isodope-a-radical-new-voice-for-nuclear/) — Energy for Humanity 📰
 - [TikTok Influencer ‘Isodope’ Is Stanning for Nuclear Energy](https://www.vice.com/en/article/y3gg3k/tiktok-influencer-isodope-is-stanning-for-nuclear-energy) — VICE 📰
 - [This radiant model wants you to stop worrying and love nuclear energy](https://grist.org/energy/this-radiant-model-wants-you-to-stop-worrying-and-love-nuclear-energy/) — Grist 📰
 - [Isabelle Boemeke Is the Nuclear Influencer the World Needs](https://www.highsnobiety.com/p/isabelle-boemeke-interview/) — Highsnobiety 📰
 - [Ep 312: Isabelle Boemeke - Nuclear Influencer, Isodope](https://www.titansofnuclear.com/experts/IsabelleBoemeke) — Titans of Nuclear 🎙
 - [How to Win Friends and Influence feat. Isabelle Boemeke](https://open.spotify.com/episode/5w3ju9iVKVDBAB5XttgQb6?nd=1&si=aRreL4aqRfKOPYDIRSrOBw) — Decouple podcast 🎙
-- [Becoming A Nuclear Energy Influencer, Mastering TikTok, & Thinking Like A Scientist](https://www.auxoro.com/podcast/isabelle-boemeke) — Auxoro podcast 🎙
+- [Becoming A Nuclear Energy Influencer, Mastering TikTok, & Thinking Like A Scientist](https://web.archive.org/web/20210627194039/https://www.auxoro.com/podcast/isabelle-boemeke) — Auxoro podcast 🎙
 
 <div class="episode-image_variable eiv-700">
 

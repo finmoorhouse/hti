@@ -32,7 +32,7 @@ In the article below, we summarise and illustrate these key ideas; providing bot
 
 - [Animal Charity Evaluators' Blog](https://animalcharityevaluators.org/blog/)
 - [Vox's Future Perfect Podcast](https://www.vox.com/future-perfect-podcast)
-- [Open Philanthropy's Farm Animal Welfare Newsletter](https://www.openphilanthropy.org/farm-animal-welfare-newsletter-archive)
+- [Open Philanthropy's Farm Animal Welfare Newsletter](https://web.archive.org/web/20201203170045/https://www.openphilanthropy.org/farm-animal-welfare-newsletter-archive)
 
 <div className="bookshelf" > <Book url="https://animalcharityevaluators.org/blog/" image="book-ace-1" spineColor='#a5e8ee'/> <Book url="https://www.vox.com/future-perfect-podcast" image="book-ace-2" spineColor='#cbe6f1'/> <Book url="https://www.openphilanthropy.org/farm-animal-welfare-newsletter-archive" image="book-ace-3" spineColor='#1d1d1d'/> </div><br/>
 
@@ -159,7 +159,7 @@ As we talk about with Manja, there are lots of opportunities for research, espec
     - Johansson-Stenman (2018) — [Animal Welfare and Social Decisions: Is it Time to Take Bentham Seriously?](https://www.sciencedirect.com/science/article/pii/S0921800917304639)
     - Eichner and Pethig (2006) — [Efficient non-anthropocentric nature protection](https://www.jstor.org/stable/41106720?seq=1)
 
-For lots more, do also check out ACE's [research library.](https://animalcharityevaluators.org/researchlibrary/#/) [Rethink Priorities](https://www.rethinkpriorities.org/ongoing-projects#animals) has a range of ongoing projects in this area. [Faunalytics](https://www.farmlytics.com/about) is also a useful resource. If you are looking to write your dissertation on this topic, you may also be eligible to enter the [Forethought Foundation Thesis Prize](https://www.forethought.org/undergraduate-thesis-prize).
+For lots more, do also check out ACE's [research library.](https://animalcharityevaluators.org/researchlibrary/#/) [Rethink Priorities](https://web.archive.org/web/20201119032543/https://www.rethinkpriorities.org/ongoing-projects#animals) has a range of ongoing projects in this area. [Faunalytics](https://www.farmlytics.com/about) is also a useful resource. If you are looking to write your dissertation on this topic, you may also be eligible to enter the [Forethought Foundation Thesis Prize](https://www.forethought.org/undergraduate-thesis-prize).
 
 ### The Meat Paradox
 

@@ -8,7 +8,7 @@ featuredImage: moebius_city_8.jpg
 backgroundImage: moebius_city_8
 date: 2024-09-14
 ---
-[Tamay Besiroglu](https://tamaybesiroglu.com/) is a researcher working on the intersection of economics and computing, focusing on AI automation. He is currently the Associate Director of [Epoch AI](https://epochai.org/), a research institute investigating key trends and questions that will shape the trajectory and governance of AI.
+[Tamay Besiroglu](https://web.archive.org/web/20240913065325/https://tamaybesiroglu.com/) is a researcher working on the intersection of economics and computing, focusing on AI automation. He is currently the Associate Director of [Epoch AI](https://epochai.org/), a research institute investigating key trends and questions that will shape the trajectory and governance of AI.
 
 {% image 'tamay' 'Tamay Besiroglu' %}
 

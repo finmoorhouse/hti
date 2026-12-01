@@ -133,7 +133,7 @@ In our interview, we discuss:
 - [An Introduction to Longtermism](https://www.effectivealtruism.org/articles/longtermism/)
 - [How much do people differ in productivity? What the evidence says.](https://80000hours.org/2021/05/how-much-do-people-differ-in-productivity/)
 	- [EA Forum post](https://forum.effectivealtruism.org/posts/ntLmCbHE2XKhfbzaX/how-much-does-performance-differ-between-people)
-- [The case for strong longtermism](https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/) by Hilary Greaves and William MacAskill
+- [The case for strong longtermism](https://web.archive.org/web/20210825185644/https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/) by Hilary Greaves and William MacAskill
 - [Benjamin Todd on what the effective altruism community most needs](https://80000hours.org/podcast/episodes/ben-todd-on-what-effective-altruism-most-needs/)
 
 ## **Follow Ben**

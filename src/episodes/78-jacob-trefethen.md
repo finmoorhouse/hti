@@ -790,7 +790,7 @@ So you'd subscribe to her Substack, or if she has both a Substack and writes pie
 
 **Fin**: Let's skim on magazines. Alright, last question is, where can people find you and find your work?
 
-**Jacob**: They can find me at [blog.jacobdefeathen.com](http://blog.jacobdefeathen.com) if you want to read some of the blog posts that we talked about. And you can find me and my colleagues in the [Open Philanthropy grants database](https://www.openphilanthropy.org/grants) where every grant we make is public, and you can poke around and filter on science and global health R&D and see what you think.
+**Jacob**: They can find me at [blog.jacobtrefethen.com](https://blog.jacobtrefethen.com) if you want to read some of the blog posts that we talked about. And you can find me and my colleagues in the [Open Philanthropy grants database](https://www.openphilanthropy.org/grants) where every grant we make is public, and you can poke around and filter on science and global health R&D and see what you think.
 
 **Fin**: Alright. Jacob Trefethen, thank you very much.
 

@@ -178,7 +178,7 @@ The idea of cognitive flexibility now enters in. Plausibly, a search algorithm t
 - 📝 [Bias in a Biased System: Visual Perceptual Prejudice](https://80a93457-7df3-471f-8728-538bb500333a.filesusr.com/ugd/131a85_ab515c199ec448b68b5c51f520281cad.pdf)
 - 📖 [Structuring Mind: The Nature of Attention and How It Shapes Consciousness](https://academic.oup.com/mind/article-abstract/128/511/945/5181401?redirectedFrom=fulltext) by Sebastian Watzl (on salience structures)
 - 📖 [Visual Intelligence: How we create what we see](http://www.cogsci.uci.edu/~ddhoff/vi.html) by Donald D. Hoffman (on the ways in which the visual system draws on priors, and more)
-- 📖 [Blindspot: The Hidden Biases of Good People](http://blindspot.fas.harvard.edu/Book) by Mahzarin Banaji and Anthony Greenwald (on implicit or unconscious biases and prejudice)
+- 📖 [Blindspot: The Hidden Biases of Good People](https://web.archive.org/web/20200805231054/http://blindspot.fas.harvard.edu/Book) by Mahzarin Banaji and Anthony Greenwald (on implicit or unconscious biases and prejudice)
 - 📝 [Radical moral encroachment: The moral stakes of racist beliefs](https://philpapers.org/archive/BASRME-2.pdf) (on the link between epistemic standards and moral considerations)
 - 🔬 [Racial discrimination is associated with distressing subthreshold positive psychotic symptoms among US urban ethnic minority young adults](https://pubmed.ncbi.nlm.nih.gov/24695907/) by Deidre Anglin et al. (evidence for an association between racial discrimination and depression, anxiety, and psychological distress)
 

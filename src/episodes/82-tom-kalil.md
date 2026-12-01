@@ -55,9 +55,9 @@ We talked about:
 
 - [Renaissance Philanthropy](https://www.renphil.org/)
 - [New Things Under the Sun](https://www.newthingsunderthesun.com/) — Matt Clancy's living literature review
-- [Fast Grants](https://fastgrants.org/)
+- [Fast Grants](https://web.archive.org/web/20220113045217/https://fastgrants.org/)
 - [DARPA](https://www.darpa.mil/)
-- [18F](https://18f.gsa.gov/)
+- [18F](https://web.archive.org/web/20241214183755/https://18f.gsa.gov/)
 - [Convergent Research](https://www.convergentresearch.org/)
 - [ARIA](https://www.aria.org.uk/) (UK's Advanced Research and Invention Agency)
 
@@ -66,9 +66,9 @@ We talked about:
 - [National Nanotechnology Initiative](https://www.nano.gov/)
 - [Protein Data Bank](https://www.rcsb.org/)
 - [BRAIN Initiative](https://braininitiative.nih.gov/)
-- [DOE Circular Economy Competition](https://www.challenge.gov/challenge/convert-to-circular/)
-- [NIH In Vivo Gene Editing Delivery Challenge](https://www.challenge.gov/challenge/nih-decoding-maternal-morbidity-data-challenge/)
-- [DARPA AI Cyber Challenge](https://www.darpa.mil/news-events/2023-08-24)
+- DOE Circular Economy Competition
+- NIH In Vivo Gene Editing Delivery Challenge
+- [DARPA AI Cyber Challenge](https://web.archive.org/web/20241214180522/https://www.darpa.mil/news-events/2023-08-24)
 - [Presidential Innovation Fellows Program](https://presidentialinnovationfellows.gov/)
 - [Challenge.gov](https://www.challenge.gov/) (government prize competitions platform)
 - [Operation Warp Speed](https://www.gao.gov/operation-warp-speed)
@@ -182,7 +182,7 @@ Rather than there being a loose academic collaboration, you’d want to say: act
 
 **Tom**: I think personnel is underrated, and I'll give you one example. President Obama's number one domestic priority was circling the drain because HHS could not contract for the development of a website. So what we did was put out the bat signal for senior technical personnel from companies like Google, Amazon, and Microsoft. They dropped whatever they were doing, worked 18 hours a day, and got [healthcare.gov](https://www.healthcare.gov/) back on track. Then the president appropriately asked, "Why don't we have these people involved at the beginning of projects as opposed to waiting until we have this disaster?" 
 
-There was an effort through organizations like the US Digital Service, [18F](https://18f.gsa.gov/), and the Presidential Innovation Fellows Program to create more people who had skills in areas like software engineering, product management, human-centered design, cybersecurity, and data science. That's had a really transformational impact. So it's not just the ability to recruit people. It's also the ability to say, "Hey, there's a whole skillset where the US has fallen behind what the state of the art is in the private sector. If we had those types of people in the US government, it would make a big difference in terms of the ability not just to develop policy, but to implement it."
+There was an effort through organizations like the US Digital Service, [18F](https://web.archive.org/web/20241214183755/https://18f.gsa.gov/), and the Presidential Innovation Fellows Program to create more people who had skills in areas like software engineering, product management, human-centered design, cybersecurity, and data science. That's had a really transformational impact. So it's not just the ability to recruit people. It's also the ability to say, "Hey, there's a whole skillset where the US has fallen behind what the state of the art is in the private sector. If we had those types of people in the US government, it would make a big difference in terms of the ability not just to develop policy, but to implement it."
 
 **Matt**: That's kind of related to the next question I wanted to ask, which is about—you could imagine change being bottlenecked, I guess, on a variety of different factors. One of them could be individuals or the personnel, as you said, like people who really have the capacity to get things done. If they're in short supply, nothing else really matters. But you could also imagine it being other things. It could be a shortage of just good ideas, or it could be that there's an incentive system, an organizational system that doesn't let ideas or effective people get things done. I'm kind of curious how you've thought about these different factors. Do any of them strike you as particularly important or underrated?
 

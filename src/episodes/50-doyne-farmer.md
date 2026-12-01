@@ -42,7 +42,7 @@ In this episode, we discuss:
 
 ### Beating Roulette
 
-- New Scientist [article](https://institutions.newscientist.com/article/mg21428644-500-roulette-beater-spills-physics-behind-victory/?ignored=irrelevant#.VPcou_mG9-4) on the physics behind it
+- New Scientist [article](https://web.archive.org/web/20260626181054/https://www.newscientist.com/article/mg21428644-500-roulette-beater-spills-physics-behind-victory/) on the physics behind it
 - [Picture](http://www.doynefarmer.com/roulette/) of the concealed computer in a show
 - [Eudaemons Collective](https://en.wikipedia.org/wiki/Eudaemons) and [Norman Packard](https://en.wikipedia.org/wiki/Norman_Packard)
 - Books on the Eudaemons: [The Eudaemonic Pie](https://www.goodreads.com/book/show/649690.The_Eudaemonic_Pie) and [The Newtoninan Casino](https://www.goodreads.com/book/show/1924347.The_Newtonian_Casino)
@@ -64,13 +64,13 @@ In this episode, we discuss:
 * [Advanced] Theiler et al. (1992): [Testing for nonlinearity in time series: the method of surrogate data](https://www.sciencedirect.com/science/article/abs/pii/016727899290102S)
 * [Advanced] Farmer & Sidorowich (1987): [Predicting chaotic time series](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.59.845)
 * [Advanced] Lillo & Farmer (2004): [The Long Memory of the Efficient Market](https://www.degruyter.com/document/doi/10.2202/1558-3708.1226/html)
-* See also Doyne's [CV](http://www.doynefarmer.com/pagecv).
+* See also Doyne's [CV](https://web.archive.org/web/20190918154035/http://www.doynefarmer.com/pagecv).
 
 ### Complexity Economics
 
 #### General / Introductions
 
-- Doyne's [Chapter 1 draft](https://static1.squarespace.com/static/54afc2eae4b0fb47dcb12dd5/t/61b371adc50ab0289c4a1751/1639149998258/DRAFT+Chapter+1+-+Making+randomness+predictable.pdf) of his upcoming book
+- Doyne's [Chapter 1 draft](https://web.archive.org/web/20220716231915/https://static1.squarespace.com/static/54afc2eae4b0fb47dcb12dd5/t/61b371adc50ab0289c4a1751/1639149998258/DRAFT+Chapter+1+-+Making+randomness+predictable.pdf) of his upcoming book
 - [Econophysics](https://en.wikipedia.org/wiki/Econophysics)
 - Exploring Economics [explainer piece](https://www.exploring-economics.org/en/orientation/complexity-economics/)
 
@@ -411,7 +411,7 @@ Well, I mean, mainstream economics models did some version of this, but they wou
 
 
 
-Yeah, I guess I came across this analogy of the alternatives to something like, you know, [agent based modelling](https://www.theorsociety.com/about-or/or-methods/agent-based-modelling/), where I think the phrase is a kind of ‘hobby horse economy’. Where we have these exogenous shocks, which tip the economy off balance. And because you can find some single fixed point it will eventually equilibrate to, and it just kind of rocks back to an equilibrium until the next shock comes along, and then it's rocking again. 
+Yeah, I guess I came across this analogy of the alternatives to something like, you know, [agent based modelling](https://web.archive.org/web/20220525024902/https://www.theorsociety.com/about-or/or-methods/agent-based-modelling/), where I think the phrase is a kind of ‘hobby horse economy’. Where we have these exogenous shocks, which tip the economy off balance. And because you can find some single fixed point it will eventually equilibrate to, and it just kind of rocks back to an equilibrium until the next shock comes along, and then it's rocking again. 
 
 
 
@@ -471,7 +471,7 @@ And is the point that you noticed this when you tried to simulate this and this 
 
 
 
-People - actually my colleague, John Geanakoplos - had built an equilibrium model where he could show in a three step process that a crash might occur when there were leveraged investors. So he could show the mechanism in a very stylized three step model. Whereas we had a model where the market just, you know, went along. And what we showed is, it's actually more than that. It's not that once in a while you get a crash, it's that there's little crashes and medium crashes and big crashes. And big crashes are rarer than the medium crashes and medium crashes are rarer than the little crashes that are happening quite frequently to these mechanisms. So we could just give a much fuller description of what was happening. And another example, we showed that if we use what's called ‘[Value at Risk](https://www.investopedia.com/terms/v/var.asp)’, which is a standard way to manage risk and financial markets that came into popularity in the 90s, and was recommended by the[ Bank of International Settlements](https://www.bis.org/) as part of what's called [Basel II](https://www.bis.org/publ/bcbsca.htm). So people were supposed to follow this. And the basic idea is that if markets become more volatile, that means that they're likely to be more volatile in the future, which means that you should reduce your leverage.
+People - actually my colleague, John Geanakoplos - had built an equilibrium model where he could show in a three step process that a crash might occur when there were leveraged investors. So he could show the mechanism in a very stylized three step model. Whereas we had a model where the market just, you know, went along. And what we showed is, it's actually more than that. It's not that once in a while you get a crash, it's that there's little crashes and medium crashes and big crashes. And big crashes are rarer than the medium crashes and medium crashes are rarer than the little crashes that are happening quite frequently to these mechanisms. So we could just give a much fuller description of what was happening. And another example, we showed that if we use what's called ‘[Value at Risk](https://www.investopedia.com/terms/v/var.asp)’, which is a standard way to manage risk and financial markets that came into popularity in the 90s, and was recommended by the[ Bank of International Settlements](https://www.bis.org/) as part of what's called [Basel II](https://web.archive.org/web/20220616064554/https://www.bis.org/publ/bcbsca.htm). So people were supposed to follow this. And the basic idea is that if markets become more volatile, that means that they're likely to be more volatile in the future, which means that you should reduce your leverage.
 
 
 

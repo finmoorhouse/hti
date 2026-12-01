@@ -12,7 +12,7 @@ google: "https://podcasts.google.com/feed/aHR0cHM6Ly9waW5lY2FzdC5jb20vZmVlZC9oZW
 status: "live"
 ---
 
-[Anders Sandberg](https://en.wikipedia.org/wiki/Anders_Sandberg) is a researcher, futurist, transhumanist and author. He holds a PhD in computational neuroscience from Stockholm University, and is currently a Senior Research Fellow at the [Future of Humanity Institute](https://www.fhi.ox.ac.uk/) at the University of Oxford. His research covers human enhancement, [exploratory engineering](https://en.wikipedia.org/wiki/Exploratory_engineering), and 'grand futures' for humanity.
+[Anders Sandberg](https://en.wikipedia.org/wiki/Anders_Sandberg) is a researcher, futurist, transhumanist and author. He holds a PhD in computational neuroscience from Stockholm University, and is currently a Senior Research Fellow at the [Future of Humanity Institute](https://web.archive.org/web/20200716233808/https://www.fhi.ox.ac.uk/) at the University of Oxford. His research covers human enhancement, [exploratory engineering](https://en.wikipedia.org/wiki/Exploratory_engineering), and 'grand futures' for humanity.
 
 This episode is a recording of a [live interview](https://www.youtube.com/watch?v=OMIWsrS39dI&list=PLwp9xeoX5p8PJKPaLePz_nrsQT6Z8X7GQ&index=19) at [EAGx Cambridge](https://www.effectivealtruism.org/ea-global/events/eagxcambridge) (2023). You can [watch the video version of the conversation here](https://www.youtube.com/watch?v=OMIWsrS39dI&list=PLwp9xeoX5p8PJKPaLePz_nrsQT6Z8X7GQ&index=19), and you can [find upcoming effective altruism conferences here](https://www.effectivealtruism.org/ea-global).
 

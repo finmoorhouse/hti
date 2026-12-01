@@ -13,7 +13,7 @@ google: "https://podcasts.google.com/feed/aHR0cHM6Ly9waW5lY2FzdC5jb20vZmVlZC9oZW
 status: "live"
 ---
 
-Dr [S. J. Beard](https://sjbeard.weebly.com/) is a research associate at the [Centre for the Study of Existential Risk](https://www.cser.ac.uk/) at the University of Cambridge, and an AHRC/BBC [New Generation Thinker](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwinzaLroeXSAhUk0oMKHZvkDqIQygQIITAA&url=http%3A%2F%2Fwww.bbc.co.uk%2Fmediacentre%2Flatestnews%2F2017%2Fnew-generation-thinkers%23heading-simon-beard&usg=AFQjCNH_ST_F446ObmDAEp5K9XbnBIBSag&sig2=XOBLPQb2y9leO-shISZ-WQ). With a background in philosophy, they work on ethical problems relating to the long-term future of humanity, as well as evaluating [extreme technological risks](https://www.cser.ac.uk/research/).
+Dr [S. J. Beard](https://sjbeard.weebly.com/) is a research associate at the [Centre for the Study of Existential Risk](https://www.cser.ac.uk/) at the University of Cambridge, and an AHRC/BBC [New Generation Thinker](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwinzaLroeXSAhUk0oMKHZvkDqIQygQIITAA&url=http%3A%2F%2Fwww.bbc.co.uk%2Fmediacentre%2Flatestnews%2F2017%2Fnew-generation-thinkers%23heading-simon-beard&usg=AFQjCNH_ST_F446ObmDAEp5K9XbnBIBSag&sig2=XOBLPQb2y9leO-shISZ-WQ). With a background in philosophy, they work on ethical problems relating to the long-term future of humanity, as well as evaluating [extreme technological risks](https://web.archive.org/web/20210119220346/https://www.cser.ac.uk/research/).
 
 In our conversation, we discuss the influence of the late philosopher Derek Parfit, and how his writing motivated the modern existential risk movement. We ask about how research at CSER gets done, how to interpret probability estimates about major one-off events like global catastrophes, and how climate change is most likely to precipitate a global catastrophe. Lastly, SJ reflects on their experience running as a political candidate, how incentives in academia may be fixed, and what COVID has taught us about the fragility of global systems. In this article, we summarise and illustrate these ideas; providing both extra examples and further reading.
 
@@ -28,7 +28,7 @@ In our conversation, we discuss the influence of the late philosopher Derek Parf
 
 - [Reasons and Persons](https://www.goodreads.com/book/show/327051.Reasons_and_Persons) by Derek Parfit
 - [The Dark Forest](https://www.goodreads.com/book/show/23168817-the-dark-forest) by Liu Cixin
-- [Silent Spring](http://www.rachelcarson.org/SilentSpring.aspx) by Rachel Carson
+- [Silent Spring](https://web.archive.org/web/20201003072449/http://www.rachelcarson.org/SilentSpring.aspx) by Rachel Carson
 
 <div className="bookshelf" > <Book url="https://www.goodreads.com/book/show/327051.Reasons_and_Persons" image="book-simon-1"/> <Book url="https://www.goodreads.com/book/show/23168817-the-dark-forest" image="book-simon-2"/> <Book url="http://www.rachelcarson.org/SilentSpring.aspx" image="book-simon-3"/> </div>
 
@@ -78,7 +78,7 @@ So SJ returned to academia. He enrolled on to LSE's '[Philosophy and Public Poli
 
 > While I was still trying to settle on what I wanted to study, I read through Derek Parfit's *Reasons and Persons* from cover to cover. I loved that book. It's my favourite book ever. I just think it's amazing for the breadth of its vision.
 
-SJ resolved on writing his thesis about some part of the book. He settled on Book 4, which discusses the ethics of future generations: a field known as [population ethics](https://www.philosophy.ox.ac.uk/population-ethics). At the same time, Oxford's [Future of Humanity Institute](fhi.ox.ac.uk/) were hiring for a postdoctoral researcher in population ethics. This was curious, he thought: the field was then perceived as already mature; a "dead-end" for a newly minted PhD. In any case, he applied and got the position.
+SJ resolved on writing his thesis about some part of the book. He settled on Book 4, which discusses the ethics of future generations: a field known as [population ethics](https://web.archive.org/web/20200919220602/https://www.philosophy.ox.ac.uk/population-ethics). At the same time, Oxford's [Future of Humanity Institute](fhi.ox.ac.uk/) were hiring for a postdoctoral researcher in population ethics. This was curious, he thought: the field was then perceived as already mature; a "dead-end" for a newly minted PhD. In any case, he applied and got the position.
 
 > I really stumbled in to the existential risk community. And here were the people who had actually achieved what I wanted to do. When I was at the LSE, looking for practical philosophers, I found lots of people who wanted to do this work but didn't have the slightest idea how to do it. When I got to FHI, I found people who not only wanted to do what I had been looking for all along, but were actually making it work.
 
@@ -92,7 +92,7 @@ In the interview, we asked about why Parfit's writing was so influential — on 
 
 {% image "parfit.jpg" "Parfit" %}
 
-##### Source: [Steve Pyke](https://www.pyke-eye.com/Published-Books/Philosophers-Volume-I/1/caption)
+##### Source: [Steve Pyke](https://web.archive.org/web/20210321214037/https://www.pyke-eye.com/Published-Books/Philosophers-Volume-I/1/caption)
 
 Parfit originally intended to study history. He was, "by all accounts, one of the most brilliant history students of his generation." But when he applied for a history fellowship at All Soul's college in Oxford, he was rejected. Only then did he decide to pursue philosophy — and taught himself the subject in 18 months. He was then granted a fellowship at All Souls, a college almost almost entirely unique for its total absence of any academic responsibilities: no teaching commitments, no requirements to publish a certain amount in a certain time. As such —
 
@@ -244,11 +244,11 @@ Yet, none of these enormous issues can be tackled by lone researchers, or even g
 
 ## Probability and Catastrophes
 
-In order to prioritise work on the most pressing risks, and to understand how various existential risks compare to one another in likelihood, it seems necessary to attribute probabilities to risks. In some cases, this seems harmless enough — for instance, we can narrow the odds of a catastrophic asteroid collision within a given century to within a fairly narrow bound based on records of previous collisions, and the orbits of known '[potentially hazardous asteroids](https://www.jpl.nasa.gov/spaceimages/details.php?id=PIA17041)' (PHAs). We also know something about the effects of such a major collision, because we have good reason to believe that the earth has experienced at least one [previous instance](https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event), which caused a mass extinction event.
+In order to prioritise work on the most pressing risks, and to understand how various existential risks compare to one another in likelihood, it seems necessary to attribute probabilities to risks. In some cases, this seems harmless enough — for instance, we can narrow the odds of a catastrophic asteroid collision within a given century to within a fairly narrow bound based on records of previous collisions, and the orbits of known '[potentially hazardous asteroids](https://web.archive.org/web/20201018005457/https://www.jpl.nasa.gov/spaceimages/details.php?id=PIA17041)' (PHAs). We also know something about the effects of such a major collision, because we have good reason to believe that the earth has experienced at least one [previous instance](https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event), which caused a mass extinction event.
 
 {% image "orbits.jpg" "Orbits" %}
 
-##### Orbits of known PHAs. Source: [NASA](https://www.jpl.nasa.gov/spaceimages/details.php?id=PIA17041)
+##### Orbits of known PHAs. Source: [NASA](https://web.archive.org/web/20201018005457/https://www.jpl.nasa.gov/spaceimages/details.php?id=PIA17041)
 
 However, it seems much harder and even less appropriate to attribute numerical probabilities to other kinds of existential risk. Suppose I come across a mysterious kind of slot machine for the first time. I want to know the probability of a 'win' for each spin; so I pull the lever 1000 times, and I win 200 times. I can be pretty confident that the probability of winning for any spin lies somewhere around 20%. Suppose there is some other mysterious slot machine which *nobody* has played. How would I begin to estimate the probability of winning now? Many—even most—of the most concerning risks represent what would be novel events, like mysterious slot machines which nobody has tested. That means we seem to have no *reference class* to go by. This generates two related questions: firstly, how can we possibly begin to reason about the probabilities of various existential risks? Secondly, in what sense is it even *meaningful* to do so? Yet, if we cannot answer these questions we seem to be forced to reason 'in the dark' — without the aid of numbers. 
 
@@ -316,10 +316,10 @@ Nonetheless, as SJ emphasises, existential risk research remains in its infancy.
 - 🎧 [The Climate Crisis as an Existential Threat with SJ Beard and Haydn Belfield](https://futureoflife.org/2019/08/01/the-climate-crisis-as-an-existential-threat-with-simon-beard-and-haydn-belfield/?cn-reloaded=1) — Future of Life Institute Podcast
 - ✒️ [A centuries-old debate about the ethics of future generations may be drawing to a close, but its conclusions raise as many questions as they answer](https://sjbeard.weebly.com/parfit-bio.html) — Simon Beard
 - 💻 [Centre for the Study of Existential Risk](https://www.cser.ac.uk/)
-- 💻 [Future of Humanity Institute](https://www.fhi.ox.ac.uk/)
+- 💻 [Future of Humanity Institute](https://web.archive.org/web/20200716233808/https://www.fhi.ox.ac.uk/)
 - 📝 [Fault Tree Analysis](https://en.wikipedia.org/wiki/Fault_tree_analysis)
 - 📝 [On the Wrongness of Human Extinction](https://www.argumenta.org/article/wrongness-human-extinction/) — SJ Beard and Patrick Kaczmarek
-- 📝 [The Paralysis Argument](https://globalprioritiesinstitute.org/william-macaskill-andreas-mogensen-the-paralysis-argument/) — William MacAskill and Andreas Mogensen
+- 📝 [The Paralysis Argument](https://web.archive.org/web/20210118174018/https://globalprioritiesinstitute.org/william-macaskill-andreas-mogensen-the-paralysis-argument/) — William MacAskill and Andreas Mogensen
 - 📝 [Existential risk and human extinction: An intellectual history](https://www.sciencedirect.com/science/article/abs/pii/S001632871930357X) — Thomas Moynihan
 
 Thank you very much to Dr S. J. Beard for his time.

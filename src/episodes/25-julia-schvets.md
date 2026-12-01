@@ -61,7 +61,7 @@ Thus, for all the value that lab experiments add, it is crucial to observe these
 
 ## Overconfidence
 
-The first of Julia's papers we discuss is "[Persistent overconfidence and biased memory: Evidence from managers](https://static1.squarespace.com/static/57bf5311197aea28a6b5c1f0/t/5d0b432f1b89af00016ebad3/1561019187408/Overconfidence_Huffman_Raymond_Shvets_05_03_19.pdf)" (2019), co-authored with [David Huffman](http://www.dbhuffman.com/) (University of Pittsburg) and [Collin Raymond](https://krannert.purdue.edu/directory/bio.php?username=raymondc&username=raymondc) (University of Purdue) .
+The first of Julia's papers we discuss is "[Persistent overconfidence and biased memory: Evidence from managers](https://web.archive.org/web/20210102233049/https://static1.squarespace.com/static/57bf5311197aea28a6b5c1f0/t/5d0b432f1b89af00016ebad3/1561019187408/Overconfidence_Huffman_Raymond_Shvets_05_03_19.pdf)" (2019), co-authored with [David Huffman](http://www.dbhuffman.com/) (University of Pittsburg) and [Collin Raymond](https://krannert.purdue.edu/directory/bio.php?username=raymondc&username=raymondc) (University of Purdue) .
 
 Overconfidence is a well-documented phenomenon and is frequently cited by psychologists. Perhaps most famously, [Svenson's (1981)](https://www.sciencedirect.com/science/article/abs/pii/0001691881900056?via%3Dihub) found that 93% of American drivers think they are better than the median. In popular culture, we can also think of the radio show [A Prairie Home Companion](https://en.wikipedia.org/wiki/A_Prairie_Home_Companion). Here the fictional town Lake Wobegon is a place "where all the women are strong, all the men are good-looking, and all the children are above average."
 
@@ -189,7 +189,7 @@ On the one hand, we can certainly think of several situations where overconfiden
 
 ## Rank Incentives
 
-The second paper we discuss in our interview is Julia's working paper called "[Rank vs Money: Evidence from Managers](https://static1.squarespace.com/static/57bf5311197aea28a6b5c1f0/t/5ecbaff03bbee218edc2be83/1590407153533/Shvets_Rank_v_Money.pdf)". Here she uses the same dataset as before, but is now looking to investigate a completely different phenomenon. In particular, Julia is trying to understand whether people are directly motivated by their relative standing in a group.
+The second paper we discuss in our interview is Julia's working paper called "Rank vs Money: Evidence from Managers". Here she uses the same dataset as before, but is now looking to investigate a completely different phenomenon. In particular, Julia is trying to understand whether people are directly motivated by their relative standing in a group.
 
 This question is less clear cut than it first appears. The core issue is that if we just look at how people respond to their rank, we might pick up on lots of different things. As Julia explains:
 
@@ -283,7 +283,7 @@ Thank you to Julia Shvets for her time.
 - Julia's [Freakonomics interview](https://freakonomics.com/podcast/change-your-mind/)
 - JEP's [symposium](https://conversableeconomist.blogspot.com/2015/11/overconfidence-ancient-evil.html) on overconfidence has three great papers on these topics
 - Clearer Thinking's [Overconfidence Analyzer](https://programs.clearerthinking.org/overconfidence_analyzer.html)
-- Robin Hanson's [blog posts](https://www.overcomingbias.com/tag/overconfidence) on overconfidence (there's lots of them!)
+- Robin Hanson's [blog posts](https://web.archive.org/web/20210201050309/https://www.overcomingbias.com/tag/overconfidence) on overconfidence (there's lots of them!)
 - Kevin Simler & Robin Hanson's [The Elephant in the Brain](https://www.elephantinthebrain.com/) explores similar examples of irrationality in the real world.
 - Other papers on rank incentives — [here](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/07/rankincentives_1.pdf) and [here](https://www.sciencedirect.com/science/article/abs/pii/S0047272712000436).
 

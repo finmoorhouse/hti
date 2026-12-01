@@ -43,15 +43,15 @@ status: "live"
   - [Create your own](https://pol.is/5cafmyhtrx) Future Generations Bill using Pol.is, created by Nathan Young
     - Plus a [report](https://pol.is/report/r8ef5zucaxxvtzkiym69b) of the results (so far)
 - Longtermist Institutions
-  - [The Long View](https://www.longview.org/_files/ugd/07becb_8fe75ba08a4c457ba2988e96e1ee6654.pdf) (Chapters 4-7) edited by Natalie Cargill and Tyler John
-  - [Longtermist institutional reform](https://globalprioritiesinstitute.org/tyler-m-john-and-william-macaskill-longtermist-institutional-reform/) by Tyler John and William MacAskill
+  - [The Long View](https://web.archive.org/web/20220518193640/https://www.longview.org/_files/ugd/07becb_8fe75ba08a4c457ba2988e96e1ee6654.pdf) (Chapters 4-7) edited by Natalie Cargill and Tyler John
+  - [Longtermist institutional reform](https://web.archive.org/web/20220623073915/https://globalprioritiesinstitute.org/tyler-m-john-and-william-macaskill-longtermist-institutional-reform/) by Tyler John and William MacAskill
     - Plus an associated [EA forum post](https://forum.effectivealtruism.org/posts/op93xvHkJ5KvCrKaj/institutions-for-future-generations)
     - Plus [criticisms](https://blog.jessriedel.com/2020/07/30/comments-on-longtermist-institutional-reform-by-john-macaskill/) by Jess Riedel
   - [Institutions for future generations tag](https://forum.effectivealtruism.org/tag/institutions-for-future-generations) on the EA Forum
   - [Disentangling "Improving Institutional Decision-Making"](https://forum.effectivealtruism.org/posts/Ds2PCjKgztXtQrqAF/disentangling-improving-institutional-decision-making-2) by Lizka
   - [Institutions for the Long Run](https://www.cjlpa.org/_files/ugd/b589e0_6cc51397ac4b4d78b2f68d8f489b0847.pdf) by Fin Moorhouse and Luca Righetti (forgive the self-promotion!)
 - Longtermism and Politics
-  - [Representation of future generations in United Kingdom policy-making](https://www.cser.ac.uk/resources/representation-future-generations/) by Natalie Jones, Mark O’Brien, and Thomas Ryan
+  - [Representation of future generations in United Kingdom policy-making](https://web.archive.org/web/20220211161959/https://www.cser.ac.uk/resources/representation-future-generations/) by Natalie Jones, Mark O’Brien, and Thomas Ryan
   - [“Don’t Look Up” and the cinema of existential risk](https://www.slowboring.com/p/dont-look-up) by Matthew Yglesias
   - UK Organisations
   - [All-Party Parliamentary Group on Future Generations](https://www.appgfuturegenerations.com/)
@@ -59,9 +59,9 @@ status: "live"
   - [Centre for the Study of Existential Risk](https://www.cser.ac.uk/)
 - International Organisations
   - [Simon Institute for Longterm Governance](https://www.simoninstitute.ch/)
-  - UN’s [Our Common Agenda](https://www.un.org/sites/un2.un.org/files/unf_our_future_agenda_en.pdf)
+  - UN’s [Our Common Agenda](https://web.archive.org/web/20220313034735/https://www.un.org/sites/un2.un.org/files/unf_our_future_agenda_en.pdf)
     - Plus an associated [EA forum post](https://forum.effectivealtruism.org/posts/Fwu2SLKeM5h5v95ww/major-un-report-discusses-existential-risk-and-future)
-  - [Legal Priorities Project](https://www.legalpriorities.org/)
+  - [Legal Priorities Project](https://web.archive.org/web/20220302181550/https://www.legalpriorities.org/)
     - Plus our [episode with Christoph Winter](https://hearthisidea.com/episodes/christoph)
 
 ## Transcript

@@ -13,10 +13,10 @@ google: "https://tinyurl.com/wcby53xt"
 status: "live"
 ---
 
-[Christoph Winter](https://www.christophwinter.net/) is an Assistant Professor of Law at ITAM in Mexico, a Visiting Scholar in Psychology at Harvard, and the founder of the [Legal Priorities Project](http://legalpriorities.org/).
+[Christoph Winter](https://www.christophwinter.net/) is an Assistant Professor of Law at ITAM in Mexico, a Visiting Scholar in Psychology at Harvard, and the founder of the [Legal Priorities Project](https://web.archive.org/web/20211020140838/http://legalpriorities.org/).
 
  In our interview, we discuss:
- -   A [global survey of legal academics](https://www.legalpriorities.org/research/protecting-future-generations.html) about protecting future generations;
+ -   A [global survey of legal academics](https://web.archive.org/web/20210920204728/https://www.legalpriorities.org/research/protecting-future-generations.html) about protecting future generations;
 -   How constitutional law might best help in this effort;
 -   Endangerment law and the "risk of creating risk";
 -   And lots more!
@@ -31,12 +31,12 @@ status: "live"
 
 - [The Vulnerable World Hypothesis](https://www.nickbostrom.com/papers/vulnerable.pdf) by Nick Bostrom
 - [The Weirdest People in the World](https://www.goodreads.com/en/book/show/51710349) by Joseph Henrich
-- [The Case for Strong Longtermism](https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/) by Will MacAskill and Hilary Greaves
+- [The Case for Strong Longtermism](https://web.archive.org/web/20210825185644/https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/) by Will MacAskill and Hilary Greaves
 
 <div className="bookshelf" > <Book url="https://www.nickbostrom.com/papers/vulnerable.pdf" image="book-christoph-1" spineColor="#06070c"/> <Book url="https://www.goodreads.com/en/book/show/51710349" image="book-christoph-2" spineColor="#cb542a"/> <Book url="https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/" image="book-christoph-3" spineColor="#232b40"/> </div><br/>
 
 ## A global survey of legal academics
-We discuss this recent [working paper](https://www.legalpriorities.org/research/protecting-future-generations.html) by Christoph and his colleague [Eric Martinez](https://www.linkedin.com/in/eric-grimani)
+We discuss this recent [working paper](https://web.archive.org/web/20210920204728/https://www.legalpriorities.org/research/protecting-future-generations.html) by Christoph and his colleague [Eric Martinez](https://www.linkedin.com/in/eric-grimani)
 
 ### Quotes from the interview
 

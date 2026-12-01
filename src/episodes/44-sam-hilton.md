@@ -54,7 +54,7 @@ In our conversation, we discuss —
 - On longtermist policy
   - Sam Hilton’s “[A practical guide to long-term planning – and suggestions for longtermism](https://forum.effectivealtruism.org/posts/wyHjpcCxuqFzzRgtX/a-practical-guide-to-long-term-planning-and-suggestions-for)”
   - [GCR Policy](https://www.gcrpolicy.com/)
-  - Training for Good’s [policy courses](https://www.trainingforgood.com/)
+  - Training for Good’s [policy courses](https://web.archive.org/web/20220330052230/https://www.trainingforgood.com/)
   - The [Effective Altruism Forum](https://forum.effectivealtruism.org/)
   - [The Bulletin of the Atomic Sciences](https://thebulletin.org/)
 
@@ -250,7 +250,7 @@ I wanted to add in this question around how you understand GiveWell and stuff, a
 
  
 
-Two of our launch charities have received GiveWell grants to date. And we think that one of our charities - [Fortify Health](https://www.fortifyhealth.global/charity-entrepreneurship.html) - has a chance of becoming a GiveWell incubator charity. So yeah, we do create charities that get that funding, and I think that is valuable. And I think that GiveWell’s top recommended charities are restricted to being charities that can absorb a certain large amount of funding, and you will find things that are more effective in terms of cost effectiveness for the world if you remove that restriction. And often those things will be smaller and harder to scale, but potentially having a much greater impact per dollar put in. So making sure that those things exist and are well funded should be something that the Effective Altruism community focuses on. And I think there are opportunities for smaller donors, in particular within the community to find those smaller projects that are perhaps even more cost effective than the most well known recommended projects and help them thrive. Yeah, and also, the other thing about GiveWell is it’s still, like very much focused on global health type interventions. So there is less focus on other areas that we might put our attention towards.
+Two of our launch charities have received GiveWell grants to date. And we think that one of our charities - [Fortify Health](https://web.archive.org/web/20220529060925/https://www.fortifyhealth.global/charity-entrepreneurship.html) - has a chance of becoming a GiveWell incubator charity. So yeah, we do create charities that get that funding, and I think that is valuable. And I think that GiveWell’s top recommended charities are restricted to being charities that can absorb a certain large amount of funding, and you will find things that are more effective in terms of cost effectiveness for the world if you remove that restriction. And often those things will be smaller and harder to scale, but potentially having a much greater impact per dollar put in. So making sure that those things exist and are well funded should be something that the Effective Altruism community focuses on. And I think there are opportunities for smaller donors, in particular within the community to find those smaller projects that are perhaps even more cost effective than the most well known recommended projects and help them thrive. Yeah, and also, the other thing about GiveWell is it’s still, like very much focused on global health type interventions. So there is less focus on other areas that we might put our attention towards.
 
 
 
@@ -1022,7 +1022,7 @@ On Charity Entrepreneurship there's now a Charity Entrepreneurship handbook avai
 
 
 
-So the thing that this makes me think about as well is this move in the 1990s towards global health R&D. So the two things that I've read on this as well, which were really cool, was the [1993 World Development Report](https://openknowledge.worldbank.org/handle/10986/5976), which I think created the concept of the DALY, and the [1996 WHO report](http://www.who.int/whr/1996/en/whr96_en.pdf), which created a strategy for investing in health R&D, which is insanely similar to I think how EAs like have this importance, tractability, neglectedness framework, and they set it out back in 1996, I think in a really cool way for the burden of disease. So, extra readings. I think if you like that book, you might also like these, like wonky policy reports.
+So the thing that this makes me think about as well is this move in the 1990s towards global health R&D. So the two things that I've read on this as well, which were really cool, was the [1993 World Development Report](https://openknowledge.worldbank.org/handle/10986/5976), which I think created the concept of the DALY, and the [1996 WHO report](https://web.archive.org/web/20220129093337/http://www.who.int/whr/1996/en/whr96_en.pdf), which created a strategy for investing in health R&D, which is insanely similar to I think how EAs like have this importance, tractability, neglectedness framework, and they set it out back in 1996, I think in a really cool way for the burden of disease. So, extra readings. I think if you like that book, you might also like these, like wonky policy reports.
 
 
 

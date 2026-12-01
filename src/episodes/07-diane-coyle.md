@@ -52,7 +52,7 @@ One explanation proposed as to why digital platforms tend to be dominated by mon
 
 What is interesting is that we have a much stronger tendency to form monopolies than normal. Critically, this is not just because of the cost structure but also because consumers want larger companies!
 
-For a more advanced model of 'superstar firms' and its macroeconomic implications see [Autor et al (2019)](https://economics.mit.edu/files/12979) or their brief [video summary](https://www.youtube.com/watch?time_continue=138&v=PW4dPJzj3cU&feature=emb_title).
+For a more advanced model of 'superstar firms' and its macroeconomic implications see [Autor et al (2019)](https://web.archive.org/web/20200223010144/https://economics.mit.edu/files/12979) or their brief [video summary](https://www.youtube.com/watch?time_continue=138&v=PW4dPJzj3cU&feature=emb_title).
 
 ### Pricing
 

@@ -13,11 +13,11 @@ google: ""
 status: "live"
 ---
 
-Michael Aird is a senior research manager at [Rethink Priorities](https://www.rethinkpriorities.org/), where he co-leads the Artificial Intelligence Governance and Strategy team alongside Amanda El-Dakhakhni. Before that he conducted nuclear risk research for Rethink Priorities and longtermist macrostrategy research for [Convergence Analysis](https://www.convergenceanalysis.org/), the [Center on Long-Term Risk](https://longtermrisk.org/), and the [Future of Humanity Institute](https://www.fhi.ox.ac.uk/). Before that, he was a teacher and a stand up comedian.
+Michael Aird is a senior research manager at [Rethink Priorities](https://www.rethinkpriorities.org/), where he co-leads the Artificial Intelligence Governance and Strategy team alongside Amanda El-Dakhakhni. Before that he conducted nuclear risk research for Rethink Priorities and longtermist macrostrategy research for [Convergence Analysis](https://www.convergenceanalysis.org/), the [Center on Long-Term Risk](https://longtermrisk.org/), and the [Future of Humanity Institute](https://web.archive.org/web/20200716233808/https://www.fhi.ox.ac.uk/). Before that, he was a teacher and a stand up comedian.
 
 Michael previously spoke to us about impact-driven research on [Episode 52](https://hearthisidea.com/episodes/aird).
 
-*Note: Rethink Priorities is [hiring for a Compute Governance Researcher or Research Assistant](https://careers.rethinkpriorities.org/en/postings/f553d816-53ef-40e6-84bb-257d550ec52b)! Applications close June 12, 2023.*
+*Note: Rethink Priorities is [hiring for a Compute Governance Researcher or Research Assistant](https://web.archive.org/web/20230607102920/https://careers.rethinkpriorities.org/en/postings/f553d816-53ef-40e6-84bb-257d550ec52b)! Applications close June 12, 2023.*
 
 <div class="episode-image_variable episode-image_smaller">
 

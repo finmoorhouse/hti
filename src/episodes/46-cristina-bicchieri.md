@@ -37,7 +37,7 @@ General resources
 ### General
 
 * Cristina’s book [The Grammar of Society](https://www.goodreads.com/book/show/398264.The_Grammar_of_Society?ac=1&from_search=true&qid=HuiP2Tg1E7&rank=1)
-* Cristina’s Coursera on [Social Norms](https://www.coursera.org/learn/norm) and [Social Change](https://www.coursera.org/learn/change)
+* Cristina’s Coursera on [Social Norms](https://www.coursera.org/learn/norms) and [Social Change](https://www.coursera.org/learn/change)
 * Cristina’s online lecture on [norm nudging](https://www.youtube.com/watch?v=iIou8JKJAVY)
 * [Stanford Encyclopaedia on social norms](https://plato.stanford.edu/entries/social-norms/)
 

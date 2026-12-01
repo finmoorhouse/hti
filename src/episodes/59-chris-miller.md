@@ -25,7 +25,7 @@ Over the next few episodes we will be exploring the potential for catastrophe ca
 
 - How semiconductors have historically been related to US military strategy
 - How the Taiwanese company [TSMC](https://www.tsmc.com/english) became such an important player in this space — while other countries’ attempts have failed
-- What the [CHIPS Act](https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/) signals about attitudes to compute governance in the decade ahead
+- What the [CHIPS Act](https://web.archive.org/web/20230302230314/https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/) signals about attitudes to compute governance in the decade ahead
 
 ### Further reading
 

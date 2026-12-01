@@ -65,7 +65,7 @@ Whilst ending extreme poverty may ultimately rely on the actions of government a
 
 - See our (upcoming) interview with Ben Todd to learn about 80,000 hours.
 
-- [Protest](https://actions.oxfam.org/great-britain/save-uk-aid/email-representative/) the UK government’s plan to cut its foreign aid budget by £4bn. If you are a British citizen, contact your MP!
+- [Protest](https://web.archive.org/web/20210128155424/https://actions.oxfam.org/great-britain/save-uk-aid/email-representative/) the UK government’s plan to cut its foreign aid budget by £4bn. If you are a British citizen, contact your MP!
 
 - If you want to volunteer, you can reach out to [Sanjay from SoGive](https://forum.effectivealtruism.org/posts/a5qSgWBLRsicYFRFm/gbp4bn-for-the-global-poor-the-uk-s-0-7) for more info.
 
@@ -159,7 +159,7 @@ Whilst ending extreme poverty may ultimately rely on the actions of government a
 
 - A [tracker](https://sdg-tracker.org/) for the Sustainable Development Goals
 
-- Assessment of the impact Covid has had on the SDGs: UNDP’s [data](https://data.undp.org/content/assessing-covid-impacts-on-the-sdgs/) and [website](https://feature.undp.org/covid-19-and-the-sdgs/); SDG integration’s [report](https://sdgintegration.undp.org/accelerating-development-progressduring-covid-19) 
+- Assessment of the impact Covid has had on the SDGs: UNDP’s [data](https://data.undp.org/content/assessing-covid-impacts-on-the-sdgs/) and [website](https://web.archive.org/web/20201221211912/https://feature.undp.org/covid-19-and-the-sdgs/); SDG integration’s [report](https://sdgintegration.undp.org/accelerating-development-progressduring-covid-19) 
 
 - [Fiscal response to Covid-19](https://www.imf.org/en/Topics/imf-and-covid19/Fiscal-Policies-Database-in-Response-to-COVID-19). The Global North has spent huge sums as a response to Covid, of which the US alone accounts for $6 trillion. By contrast, many developing countries have seen their budgets decline as debt vulnerabilities grow
 
@@ -207,7 +207,7 @@ Source: [IMF](https://www.imf.org/en/Topics/imf-and-covid19/Fiscal-Policies-Data
 
 Source: [IPCC](https://www.ipcc.ch/sr15/chapter/spm/b/spm2/)
 
-- [Future Proof Report](https://www.longtermresilience.org/futureproof) (2021) — How to make the UK more resilient to future catastrophic risks
+- [Future Proof Report](https://www.longtermresilience.org/future-proof-a-roadmap-to-boost-the-uks-resilience-to-extreme-risks/) (2021) — How to make the UK more resilient to future catastrophic risks
 - Toby Ord (2021) “[The Precipice](https://www.goodreads.com/book/show/50485582-the-precipice?ac=1&from_search=true&qid=6FF3rGZutY&rank=2)” and [further resources](https://theprecipice.com/resources) — A comprehensive survey of the existential threats facing humanity and how to safeguard our potential
 - Nick Bostrom (2013) “‘[Existential Risk Prevention as Global Priority](https://www.existential-risk.org/concept.pdf)” and [further readings](https://www.existential-risk.org/) — The go-to paper of the “x-risk” literature
 

@@ -39,13 +39,13 @@ In this episode we discuss:
 * Courses: [AGI](https://www.agisafetyfundamentals.com/?utm_source=Hear+this+idea+website&utm_medium=Dewi+hti+podcast&utm_campaign=BlueDot+Impact), [Alternative Proteins](https://alternativeproteinfundamentals.com/?utm_source=Hear+this+idea+website&utm_medium=Dewi+hti+podcast&utm_campaign=BlueDot+Impact), GCBRs [coming soon]
 * [Retrospective on the Summer 2021 AGI Safety Fundamentals](https://forum.effectivealtruism.org/posts/QNhpbvyAHZwBiyKmB/retrospective-on-the-summer-2021-agi-safety-fundamentals)
 * [Minerva University](https://www.minerva.edu/) and "[Building the Intentional University](https://www.goodreads.com/book/show/36425986-building-the-intentional-university)"
-* [Cambridge Existential Risks Initiative](https://www.camxrisk.org/) and its [Fellowship Programme](https://www.cerifellowship.org/)
+* [Cambridge Existential Risks Initiative](https://www.camxrisk.org/) and its [Fellowship Programme](https://web.archive.org/web/20230117041909/https://www.cerifellowship.org/)
 
 ### Effective Altruism Community Building
 
 * Strategy
   * [Longtermist EA needs more Phase 2 work](https://forum.effectivealtruism.org/posts/TruJuwtdfszFJgzwB/longtermist-ea-needs-more-phase-2-work)
-  * [Focused Research Organisations](https://www.dayoneproject.org/ideas/focused-research-organizations-to-accelerate-science-technology-and-medicine) (e.g. [Convergent](https://www.convergentresearch.org/), [Astera](https://astera.org/fros/))
+  * [Focused Research Organisations](https://www.dayoneproject.org/ideas/focused-research-organizations-to-accelerate-science-technology-and-medicine) (e.g. [Convergent](https://www.convergentresearch.org/), [Astera](https://web.archive.org/web/20220927024433/https://astera.org/fros/))
   * ["Big tent" effective altruism is very important (particularly right now)](https://forum.effectivealtruism.org/posts/SjK9mzSkWQttykKu6/big-tent-effective-altruism-is-very-important-particularly) 
 * Talent gaps
   * [Think twice before talking about ‘talent gaps’—clarifying nine misconceptions](https://80000hours.org/2018/11/clarifying-talent-gaps/)
